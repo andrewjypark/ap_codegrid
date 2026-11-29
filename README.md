@@ -178,6 +178,8 @@ This starts 5 processes at once (via concurrently), each in its own labeled, col
 - ilcapo-cg - ilcapo/cg_example, at http://localhost:3217/ilcapo/cg_example/
 - ingamana - ingamana/mine, at http://localhost:3118/ingamana/
 - ingamana-cg - ingamana/cg_example, at http://localhost:3218/ingamana/cg_example/
+- kvs-studio - kvs-studio/mine, at http://localhost:3119/kvs-studio/
+- kvs-studio-cg - kvs-studio/cg_example, at http://localhost:3219/kvs-studio/cg_example/
 
 Open http://localhost:8080 and click a project link - the homepage detects it's running
 locally and automatically points each link at that zone's dev server above, instead of the
@@ -219,6 +221,8 @@ production-only or Vercel-only issue. If clicking a nav link locally lands on a 
 | ap-codegrid-sticky-cg | tutorials/sticky-cards/cg_example/ | /sticky-cards/cg_example |
 | ap-codegrid-mubien | tutorials/mubien/mine/ | /mubien (Vite `base`) |
 | ap-codegrid-mubien-cg | tutorials/mubien/cg_example/ | /mubien/cg_example (Vite `base`) |
+| ap-codegrid-kvs-studio | tutorials/kvs-studio/mine/ | /kvs-studio (Vite `base`) |
+| ap-codegrid-kvs-studio-cg | tutorials/kvs-studio/cg_example/ | /kvs-studio/cg_example (Vite `base`) |
 | ap-codegrid-ingamana | tutorials/ingamana/mine/ | /ingamana (basePath) |
 | ap-codegrid-ingamana-cg | tutorials/ingamana/cg_example/ | /ingamana/cg_example (basePath) |
 | ap-codegrid-ilcapo | tutorials/ilcapo/mine/ | /ilcapo (Vite `base`) |

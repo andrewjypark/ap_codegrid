@@ -203,6 +203,12 @@
     { "source": "/ingamana/cg_example/:match*", "destination": "https://ap-codegrid-ingamana-cg.vercel.app/ingamana/cg_example/:match*" },
     { "source": "/ingamana", "destination": "https://ap-codegrid-ingamana.vercel.app/ingamana" },
     { "source": "/ingamana/", "destination": "https://ap-codegrid-ingamana.vercel.app/ingamana/" },
-    { "source": "/ingamana/:match*", "destination": "https://ap-codegrid-ingamana.vercel.app/ingamana/:match*" }
+    { "source": "/ingamana/:match*", "destination": "https://ap-codegrid-ingamana.vercel.app/ingamana/:match*" },
+    { "source": "/kvs-studio/cg_example", "destination": "https://ap-codegrid-kvs-studio-cg.vercel.app/kvs-studio/cg_example/" },
+    { "source": "/kvs-studio/cg_example/", "destination": "https://ap-codegrid-kvs-studio-cg.vercel.app/kvs-studio/cg_example/" },
+    { "source": "/kvs-studio/cg_example/:match*", "destination": "https://ap-codegrid-kvs-studio-cg.vercel.app/kvs-studio/cg_example/:match*" },
+    { "source": "/kvs-studio", "destination": "https://ap-codegrid-kvs-studio.vercel.app/kvs-studio/" },
+    { "source": "/kvs-studio/", "destination": "https://ap-codegrid-kvs-studio.vercel.app/kvs-studio/" },
+    { "source": "/kvs-studio/:match*", "destination": "https://ap-codegrid-kvs-studio.vercel.app/kvs-studio/:match*" }
   ]
 }
