@@ -105,6 +105,12 @@
     { "source": "/block-reveal/station/", "destination": "https://ap-codegrid-block-reveal.vercel.app/block-reveal/station/" },
     { "source": "/block-reveal", "destination": "https://ap-codegrid-block-reveal.vercel.app/block-reveal" },
     { "source": "/block-reveal/", "destination": "https://ap-codegrid-block-reveal.vercel.app/block-reveal/" },
-    { "source": "/block-reveal/:match*", "destination": "https://ap-codegrid-block-reveal.vercel.app/block-reveal/:match*" }
+    { "source": "/block-reveal/:match*", "destination": "https://ap-codegrid-block-reveal.vercel.app/block-reveal/:match*" },
+    { "source": "/aminezegmou/cg_example", "destination": "https://ap-codegrid-aminezegmou-cg.vercel.app/aminezegmou/cg_example/" },
+    { "source": "/aminezegmou/cg_example/", "destination": "https://ap-codegrid-aminezegmou-cg.vercel.app/aminezegmou/cg_example/" },
+    { "source": "/aminezegmou/cg_example/:match*", "destination": "https://ap-codegrid-aminezegmou-cg.vercel.app/aminezegmou/cg_example/:match*" },
+    { "source": "/aminezegmou", "destination": "https://ap-codegrid-aminezegmou.vercel.app/aminezegmou/" },
+    { "source": "/aminezegmou/", "destination": "https://ap-codegrid-aminezegmou.vercel.app/aminezegmou/" },
+    { "source": "/aminezegmou/:match*", "destination": "https://ap-codegrid-aminezegmou.vercel.app/aminezegmou/:match*" }
   ]
 }
