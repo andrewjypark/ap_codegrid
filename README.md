@@ -158,6 +158,8 @@ This starts 5 processes at once (via concurrently), each in its own labeled, col
 - cominvi-menu-cg - cominvi-menu/cg_example, at http://localhost:3207/cominvi-menu/cg_example/
 - cominvi-menu-next - cominvi-menu-next/mine, at http://localhost:3108/cominvi-menu-next/
 - cominvi-menu-next-cg - cominvi-menu-next/cg_example, at http://localhost:3208/cominvi-menu-next/cg_example/
+- crency-faq - crency-faq/mine, at http://localhost:3109/crency-faq/
+- crency-faq-cg - crency-faq/cg_example, at http://localhost:3209/crency-faq/cg_example/
 
 Open http://localhost:8080 and click a project link - the homepage detects it's running
 locally and automatically points each link at that zone's dev server above, instead of the
@@ -199,6 +201,8 @@ production-only or Vercel-only issue. If clicking a nav link locally lands on a 
 | ap-codegrid-sticky-cg | tutorials/sticky-cards/cg_example/ | /sticky-cards/cg_example |
 | ap-codegrid-mubien | tutorials/mubien/mine/ | /mubien (Vite `base`) |
 | ap-codegrid-mubien-cg | tutorials/mubien/cg_example/ | /mubien/cg_example (Vite `base`) |
+| ap-codegrid-crency-faq | tutorials/crency-faq/mine/ | /crency-faq (Vite `base`) |
+| ap-codegrid-crency-faq-cg | tutorials/crency-faq/cg_example/ | /crency-faq/cg_example (Vite `base`) |
 | ap-codegrid-cominvi-menu-next | tutorials/cominvi-menu-next/mine/ | /cominvi-menu-next (basePath) |
 | ap-codegrid-cominvi-menu-next-cg | tutorials/cominvi-menu-next/cg_example/ | /cominvi-menu-next/cg_example (basePath) |
 | ap-codegrid-cominvi-menu | tutorials/cominvi-menu/mine/ | /cominvi-menu (Vite `base`) |

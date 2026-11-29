@@ -135,6 +135,12 @@
     { "source": "/cominvi-menu-next/cg_example/:match*", "destination": "https://ap-codegrid-cominvi-menu-next-cg.vercel.app/cominvi-menu-next/cg_example/:match*" },
     { "source": "/cominvi-menu-next", "destination": "https://ap-codegrid-cominvi-menu-next.vercel.app/cominvi-menu-next" },
     { "source": "/cominvi-menu-next/", "destination": "https://ap-codegrid-cominvi-menu-next.vercel.app/cominvi-menu-next/" },
-    { "source": "/cominvi-menu-next/:match*", "destination": "https://ap-codegrid-cominvi-menu-next.vercel.app/cominvi-menu-next/:match*" }
+    { "source": "/cominvi-menu-next/:match*", "destination": "https://ap-codegrid-cominvi-menu-next.vercel.app/cominvi-menu-next/:match*" },
+    { "source": "/crency-faq/cg_example", "destination": "https://ap-codegrid-crency-faq-cg.vercel.app/crency-faq/cg_example/" },
+    { "source": "/crency-faq/cg_example/", "destination": "https://ap-codegrid-crency-faq-cg.vercel.app/crency-faq/cg_example/" },
+    { "source": "/crency-faq/cg_example/:match*", "destination": "https://ap-codegrid-crency-faq-cg.vercel.app/crency-faq/cg_example/:match*" },
+    { "source": "/crency-faq", "destination": "https://ap-codegrid-crency-faq.vercel.app/crency-faq/" },
+    { "source": "/crency-faq/", "destination": "https://ap-codegrid-crency-faq.vercel.app/crency-faq/" },
+    { "source": "/crency-faq/:match*", "destination": "https://ap-codegrid-crency-faq.vercel.app/crency-faq/:match*" }
   ]
 }
