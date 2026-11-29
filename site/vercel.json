@@ -321,6 +321,12 @@
     { "source": "/waabi/cg_example/:match*", "destination": "https://ap-codegrid-waabi-cg.vercel.app/waabi/cg_example/:match*" },
     { "source": "/waabi", "destination": "https://ap-codegrid-waabi.vercel.app/waabi/" },
     { "source": "/waabi/", "destination": "https://ap-codegrid-waabi.vercel.app/waabi/" },
-    { "source": "/waabi/:match*", "destination": "https://ap-codegrid-waabi.vercel.app/waabi/:match*" }
+    { "source": "/waabi/:match*", "destination": "https://ap-codegrid-waabi.vercel.app/waabi/:match*" },
+    { "source": "/zentry/cg_example", "destination": "https://ap-codegrid-zentry-cg.vercel.app/zentry/cg_example/" },
+    { "source": "/zentry/cg_example/", "destination": "https://ap-codegrid-zentry-cg.vercel.app/zentry/cg_example/" },
+    { "source": "/zentry/cg_example/:match*", "destination": "https://ap-codegrid-zentry-cg.vercel.app/zentry/cg_example/:match*" },
+    { "source": "/zentry", "destination": "https://ap-codegrid-zentry.vercel.app/zentry/" },
+    { "source": "/zentry/", "destination": "https://ap-codegrid-zentry.vercel.app/zentry/" },
+    { "source": "/zentry/:match*", "destination": "https://ap-codegrid-zentry.vercel.app/zentry/:match*" }
   ]
 }
