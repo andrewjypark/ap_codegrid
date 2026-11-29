@@ -128,6 +128,8 @@ This starts 5 processes at once (via concurrently), each in its own labeled, col
 - sticky-cg - sticky-cards/cg_example, at http://localhost:3010/sticky-cards/cg_example/
 - mubien - mubien/mine, at http://localhost:3004/mubien/
 - mubien-cg - mubien/cg_example, at http://localhost:3014/mubien/cg_example/
+- telescope - telescope/mine, at http://localhost:3020/telescope/
+- telescope-cg - telescope/cg_example, at http://localhost:3030/telescope/cg_example/
 
 Open http://localhost:8080 and click a project link - the homepage detects it's running
 locally and automatically points each link at that zone's dev server above, instead of the
@@ -155,6 +157,8 @@ production-only or Vercel-only issue. If clicking a nav link locally lands on a 
 | ap-codegrid-sticky-cg | tutorials/sticky-cards/cg_example/ | /sticky-cards/cg_example |
 | ap-codegrid-mubien | tutorials/mubien/mine/ | /mubien (Vite `base`) |
 | ap-codegrid-mubien-cg | tutorials/mubien/cg_example/ | /mubien/cg_example (Vite `base`) |
+| ap-codegrid-telescope | tutorials/telescope/mine/ | /telescope (Vite `base`) |
+| ap-codegrid-telescope-cg | tutorials/telescope/cg_example/ | /telescope/cg_example (Vite `base`) |
 
 site/vercel.json routes requests to the right zone: each path prefix is rewritten to that zone's own `*.vercel.app` domain, keeping the full prefixed path (not stripped) so it lines up with that zone's basePath. The homepage project itself serves `/` directly - no rewrite needed there. Rule order matters: a cg_example rule must come before its parent zone's catch-all rule, or the catch-all would swallow it first.
 

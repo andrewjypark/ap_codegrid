@@ -33,6 +33,12 @@
     { "source": "/mubien/cg_example/:match*", "destination": "https://ap-codegrid-mubien-cg.vercel.app/mubien/cg_example/:match*" },
     { "source": "/mubien", "destination": "https://ap-codegrid-mubien.vercel.app/mubien/" },
     { "source": "/mubien/", "destination": "https://ap-codegrid-mubien.vercel.app/mubien/" },
-    { "source": "/mubien/:match*", "destination": "https://ap-codegrid-mubien.vercel.app/mubien/:match*" }
+    { "source": "/mubien/:match*", "destination": "https://ap-codegrid-mubien.vercel.app/mubien/:match*" },
+    { "source": "/telescope/cg_example", "destination": "https://ap-codegrid-telescope-cg.vercel.app/telescope/cg_example/" },
+    { "source": "/telescope/cg_example/", "destination": "https://ap-codegrid-telescope-cg.vercel.app/telescope/cg_example/" },
+    { "source": "/telescope/cg_example/:match*", "destination": "https://ap-codegrid-telescope-cg.vercel.app/telescope/cg_example/:match*" },
+    { "source": "/telescope", "destination": "https://ap-codegrid-telescope.vercel.app/telescope/" },
+    { "source": "/telescope/", "destination": "https://ap-codegrid-telescope.vercel.app/telescope/" },
+    { "source": "/telescope/:match*", "destination": "https://ap-codegrid-telescope.vercel.app/telescope/:match*" }
   ]
 }

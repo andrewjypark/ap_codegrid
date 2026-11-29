@@ -2,15 +2,17 @@
   "name": "ap_codegrid",
   "private": true,
   "scripts": {
-    "setup": "npm install && npm install --prefix tutorials/obsidian/mine && npm install --prefix tutorials/obsidian/cg_example && npm install --prefix tutorials/sticky-cards/mine && npm install --prefix tutorials/sticky-cards/cg_example && npm install --prefix tutorials/mubien/mine && npm install --prefix tutorials/mubien/cg_example",
-    "dev": "concurrently -n site,obsidian,obsidian-cg,sticky,sticky-cg,mubien,mubien-cg -c blue,green,green,magenta,magenta,cyan,cyan \"npm:dev:site\" \"npm:dev:obsidian\" \"npm:dev:obsidian-cg\" \"npm:dev:sticky\" \"npm:dev:sticky-cg\" \"npm:dev:mubien\" \"npm:dev:mubien-cg\"",
+    "setup": "npm install && npm install --prefix tutorials/obsidian/mine && npm install --prefix tutorials/obsidian/cg_example && npm install --prefix tutorials/sticky-cards/mine && npm install --prefix tutorials/sticky-cards/cg_example && npm install --prefix tutorials/mubien/mine && npm install --prefix tutorials/mubien/cg_example && npm install --prefix tutorials/telescope/mine && npm install --prefix tutorials/telescope/cg_example",
+    "dev": "concurrently -n site,obsidian,obsidian-cg,sticky,sticky-cg,mubien,mubien-cg,telescope,telescope-cg -c blue,green,green,magenta,magenta,cyan,cyan,yellow,yellow \"npm:dev:site\" \"npm:dev:obsidian\" \"npm:dev:obsidian-cg\" \"npm:dev:sticky\" \"npm:dev:sticky-cg\" \"npm:dev:mubien\" \"npm:dev:mubien-cg\" \"npm:dev:telescope\" \"npm:dev:telescope-cg\"",
     "dev:site": "npx --yes live-server site --port=8080 --no-browser",
     "dev:obsidian": "cd tutorials/obsidian/mine && ./node_modules/.bin/next dev -p 3002",
     "dev:obsidian-cg": "cd tutorials/obsidian/cg_example && ./node_modules/.bin/next dev -p 3012",
     "dev:sticky": "cd tutorials/sticky-cards/mine && ./node_modules/.bin/next dev -p 3000",
     "dev:sticky-cg": "cd tutorials/sticky-cards/cg_example && ./node_modules/.bin/next dev -p 3010",
     "dev:mubien": "cd tutorials/mubien/mine && ./node_modules/.bin/vite --port 3004 --strictPort",
-    "dev:mubien-cg": "cd tutorials/mubien/cg_example && ./node_modules/.bin/vite --port 3014 --strictPort"
+    "dev:mubien-cg": "cd tutorials/mubien/cg_example && ./node_modules/.bin/vite --port 3014 --strictPort",
+    "dev:telescope": "cd tutorials/telescope/mine && ./node_modules/.bin/vite --port 3020 --strictPort",
+    "dev:telescope-cg": "cd tutorials/telescope/cg_example && ./node_modules/.bin/vite --port 3030 --strictPort"
   },
   "devDependencies": {
     "concurrently": "^9.1.0"
