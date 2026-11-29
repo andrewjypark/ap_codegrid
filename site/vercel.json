@@ -259,6 +259,12 @@
     { "source": "/otsuka/cg_example/:match*", "destination": "https://ap-codegrid-otsuka-cg.vercel.app/otsuka/cg_example/:match*" },
     { "source": "/otsuka", "destination": "https://ap-codegrid-otsuka.vercel.app/otsuka/" },
     { "source": "/otsuka/", "destination": "https://ap-codegrid-otsuka.vercel.app/otsuka/" },
-    { "source": "/otsuka/:match*", "destination": "https://ap-codegrid-otsuka.vercel.app/otsuka/:match*" }
+    { "source": "/otsuka/:match*", "destination": "https://ap-codegrid-otsuka.vercel.app/otsuka/:match*" },
+    { "source": "/overlay-menu/cg_example", "destination": "https://ap-codegrid-overlay-menu-cg.vercel.app/overlay-menu/cg_example/" },
+    { "source": "/overlay-menu/cg_example/", "destination": "https://ap-codegrid-overlay-menu-cg.vercel.app/overlay-menu/cg_example/" },
+    { "source": "/overlay-menu/cg_example/:match*", "destination": "https://ap-codegrid-overlay-menu-cg.vercel.app/overlay-menu/cg_example/:match*" },
+    { "source": "/overlay-menu", "destination": "https://ap-codegrid-overlay-menu.vercel.app/overlay-menu/" },
+    { "source": "/overlay-menu/", "destination": "https://ap-codegrid-overlay-menu.vercel.app/overlay-menu/" },
+    { "source": "/overlay-menu/:match*", "destination": "https://ap-codegrid-overlay-menu.vercel.app/overlay-menu/:match*" }
   ]
 }
