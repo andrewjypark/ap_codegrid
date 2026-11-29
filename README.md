@@ -218,6 +218,8 @@ This starts 5 processes at once (via concurrently), each in its own labeled, col
 - voltlites-cg - voltlites/cg_example, at http://localhost:3237/voltlites/cg_example/
 - next-carousel - next-carousel/mine, at http://localhost:3138/next-carousel/
 - next-carousel-cg - next-carousel/cg_example, at http://localhost:3238/next-carousel/cg_example/
+- vinyl-cover - vinyl-cover/mine, at http://localhost:3139/vinyl-cover/
+- vinyl-cover-cg - vinyl-cover/cg_example, at http://localhost:3239/vinyl-cover/cg_example/
 
 Open http://localhost:8080 and click a project link - the homepage detects it's running
 locally and automatically points each link at that zone's dev server above, instead of the
@@ -259,6 +261,8 @@ production-only or Vercel-only issue. If clicking a nav link locally lands on a 
 | ap-codegrid-sticky-cg | tutorials/sticky-cards/cg_example/ | /sticky-cards/cg_example |
 | ap-codegrid-mubien | tutorials/mubien/mine/ | /mubien (Vite `base`) |
 | ap-codegrid-mubien-cg | tutorials/mubien/cg_example/ | /mubien/cg_example (Vite `base`) |
+| ap-codegrid-vinyl-cover | tutorials/vinyl-cover/mine/ | /vinyl-cover (basePath) |
+| ap-codegrid-vinyl-cover-cg | tutorials/vinyl-cover/cg_example/ | /vinyl-cover/cg_example (basePath) |
 | ap-codegrid-next-carousel | tutorials/next-carousel/mine/ | /next-carousel (basePath) |
 | ap-codegrid-next-carousel-cg | tutorials/next-carousel/cg_example/ | /next-carousel/cg_example (basePath) |
 | ap-codegrid-voltlites | tutorials/voltlites/mine/ | /voltlites (Vite `base`) |

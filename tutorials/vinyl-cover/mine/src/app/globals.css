@@ -1,0 +1,87 @@
+/* ap-ds-storybook (same setup as obsidian/mine): tokens, base sheet,
+   core_dark fonts. Theme set on <html> in layout.js; <ViewportSync /> there keeps data-viewport in sync. */
+@import "ap-ds-storybook/build/all-combinations/css/variables.css";
+@import "ap-ds-storybook/styles/base.css";
+@import "ap-ds-storybook/assets/fonts/twk-lausanne/twk-lausanne.css";
+@import "ap-ds-storybook/assets/fonts/twk-continental/twk-continental.css";
+@import "ap-ds-storybook/assets/fonts/novela/novela.css";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  /* original Codegrid values:
+  background-color: #000; */
+  background: var(--ap-tier-2-color-background-base);
+  color: var(--ap-tier-2-color-content-default);
+  font: var(--ap-tier-2-typography-body-default);
+}
+
+.container {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+}
+
+img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+svg {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  overflow: visible;
+}
+
+path {
+  fill: transparent;
+}
+
+textPath {
+  fill: #fff;
+}
+
+text {
+  text-transform: uppercase;
+  fill: #fff;
+}
+
+#text-primary {
+  font-family: "Tusker Grotesk", sans-serif;
+  font-size: 46px;
+}
+
+#text-secondary {
+  font-family: "PP Neue Montreal", sans-serif;
+  font-size: 20px;
+}
+
+.disk {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 550px;
+  height: 550px;
+  border-radius: 100%;
+}
+
+.cover-img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 250px;
+  height: 250px;
+  border-radius: 100%;
+  overflow: hidden;
+}

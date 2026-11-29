@@ -339,6 +339,12 @@
     { "source": "/next-carousel/cg_example/:match*", "destination": "https://ap-codegrid-next-carousel-cg.vercel.app/next-carousel/cg_example/:match*" },
     { "source": "/next-carousel", "destination": "https://ap-codegrid-next-carousel.vercel.app/next-carousel" },
     { "source": "/next-carousel/", "destination": "https://ap-codegrid-next-carousel.vercel.app/next-carousel/" },
-    { "source": "/next-carousel/:match*", "destination": "https://ap-codegrid-next-carousel.vercel.app/next-carousel/:match*" }
+    { "source": "/next-carousel/:match*", "destination": "https://ap-codegrid-next-carousel.vercel.app/next-carousel/:match*" },
+    { "source": "/vinyl-cover/cg_example", "destination": "https://ap-codegrid-vinyl-cover-cg.vercel.app/vinyl-cover/cg_example" },
+    { "source": "/vinyl-cover/cg_example/", "destination": "https://ap-codegrid-vinyl-cover-cg.vercel.app/vinyl-cover/cg_example/" },
+    { "source": "/vinyl-cover/cg_example/:match*", "destination": "https://ap-codegrid-vinyl-cover-cg.vercel.app/vinyl-cover/cg_example/:match*" },
+    { "source": "/vinyl-cover", "destination": "https://ap-codegrid-vinyl-cover.vercel.app/vinyl-cover" },
+    { "source": "/vinyl-cover/", "destination": "https://ap-codegrid-vinyl-cover.vercel.app/vinyl-cover/" },
+    { "source": "/vinyl-cover/:match*", "destination": "https://ap-codegrid-vinyl-cover.vercel.app/vinyl-cover/:match*" }
   ]
 }
