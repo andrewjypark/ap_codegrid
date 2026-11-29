@@ -271,6 +271,12 @@
     { "source": "/page-curl/cg_example/:match*", "destination": "https://ap-codegrid-page-curl-cg.vercel.app/page-curl/cg_example/:match*" },
     { "source": "/page-curl", "destination": "https://ap-codegrid-page-curl.vercel.app/page-curl/" },
     { "source": "/page-curl/", "destination": "https://ap-codegrid-page-curl.vercel.app/page-curl/" },
-    { "source": "/page-curl/:match*", "destination": "https://ap-codegrid-page-curl.vercel.app/page-curl/:match*" }
+    { "source": "/page-curl/:match*", "destination": "https://ap-codegrid-page-curl.vercel.app/page-curl/:match*" },
+    { "source": "/poly-app/cg_example", "destination": "https://ap-codegrid-poly-app-cg.vercel.app/poly-app/cg_example/" },
+    { "source": "/poly-app/cg_example/", "destination": "https://ap-codegrid-poly-app-cg.vercel.app/poly-app/cg_example/" },
+    { "source": "/poly-app/cg_example/:match*", "destination": "https://ap-codegrid-poly-app-cg.vercel.app/poly-app/cg_example/:match*" },
+    { "source": "/poly-app", "destination": "https://ap-codegrid-poly-app.vercel.app/poly-app/" },
+    { "source": "/poly-app/", "destination": "https://ap-codegrid-poly-app.vercel.app/poly-app/" },
+    { "source": "/poly-app/:match*", "destination": "https://ap-codegrid-poly-app.vercel.app/poly-app/:match*" }
   ]
 }

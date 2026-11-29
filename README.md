@@ -198,6 +198,8 @@ This starts 5 processes at once (via concurrently), each in its own labeled, col
 - overlay-menu-cg - overlay-menu/cg_example, at http://localhost:3227/overlay-menu/cg_example/
 - page-curl - page-curl/mine, at http://localhost:3128/page-curl/
 - page-curl-cg - page-curl/cg_example, at http://localhost:3228/page-curl/cg_example/
+- poly-app - poly-app/mine, at http://localhost:3129/poly-app/
+- poly-app-cg - poly-app/cg_example, at http://localhost:3229/poly-app/cg_example/
 
 Open http://localhost:8080 and click a project link - the homepage detects it's running
 locally and automatically points each link at that zone's dev server above, instead of the
@@ -239,6 +241,8 @@ production-only or Vercel-only issue. If clicking a nav link locally lands on a 
 | ap-codegrid-sticky-cg | tutorials/sticky-cards/cg_example/ | /sticky-cards/cg_example |
 | ap-codegrid-mubien | tutorials/mubien/mine/ | /mubien (Vite `base`) |
 | ap-codegrid-mubien-cg | tutorials/mubien/cg_example/ | /mubien/cg_example (Vite `base`) |
+| ap-codegrid-poly-app | tutorials/poly-app/mine/ | /poly-app (Vite `base`) |
+| ap-codegrid-poly-app-cg | tutorials/poly-app/cg_example/ | /poly-app/cg_example (Vite `base`) |
 | ap-codegrid-page-curl | tutorials/page-curl/mine/ | /page-curl (Vite `base`) |
 | ap-codegrid-page-curl-cg | tutorials/page-curl/cg_example/ | /page-curl/cg_example (Vite `base`) |
 | ap-codegrid-overlay-menu | tutorials/overlay-menu/mine/ | /overlay-menu (Vite `base`) |
