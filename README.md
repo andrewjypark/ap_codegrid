@@ -164,6 +164,8 @@ This starts 5 processes at once (via concurrently), each in its own labeled, col
 - danielkorr-cg - danielkorr/cg_example, at http://localhost:3210/danielkorr/cg_example/
 - discovermarket - discovermarket/mine, at http://localhost:3111/discovermarket/
 - discovermarket-cg - discovermarket/cg_example, at http://localhost:3211/discovermarket/cg_example/
+- forgeautomotive - forgeautomotive/mine, at http://localhost:3112/forgeautomotive/
+- forgeautomotive-cg - forgeautomotive/cg_example, at http://localhost:3212/forgeautomotive/cg_example/
 
 Open http://localhost:8080 and click a project link - the homepage detects it's running
 locally and automatically points each link at that zone's dev server above, instead of the
@@ -205,6 +207,8 @@ production-only or Vercel-only issue. If clicking a nav link locally lands on a 
 | ap-codegrid-sticky-cg | tutorials/sticky-cards/cg_example/ | /sticky-cards/cg_example |
 | ap-codegrid-mubien | tutorials/mubien/mine/ | /mubien (Vite `base`) |
 | ap-codegrid-mubien-cg | tutorials/mubien/cg_example/ | /mubien/cg_example (Vite `base`) |
+| ap-codegrid-forgeautomotive | tutorials/forgeautomotive/mine/ | /forgeautomotive (Vite `base`) |
+| ap-codegrid-forgeautomotive-cg | tutorials/forgeautomotive/cg_example/ | /forgeautomotive/cg_example (Vite `base`) |
 | ap-codegrid-discovermarket | tutorials/discovermarket/mine/ | /discovermarket (Vite `base`) |
 | ap-codegrid-discovermarket-cg | tutorials/discovermarket/cg_example/ | /discovermarket/cg_example (Vite `base`) |
 | ap-codegrid-danielkorr | tutorials/danielkorr/mine/ | /danielkorr (Vite `base`) |

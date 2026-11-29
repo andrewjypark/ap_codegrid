@@ -153,6 +153,12 @@
     { "source": "/discovermarket/cg_example/:match*", "destination": "https://ap-codegrid-discovermarket-cg.vercel.app/discovermarket/cg_example/:match*" },
     { "source": "/discovermarket", "destination": "https://ap-codegrid-discovermarket.vercel.app/discovermarket/" },
     { "source": "/discovermarket/", "destination": "https://ap-codegrid-discovermarket.vercel.app/discovermarket/" },
-    { "source": "/discovermarket/:match*", "destination": "https://ap-codegrid-discovermarket.vercel.app/discovermarket/:match*" }
+    { "source": "/discovermarket/:match*", "destination": "https://ap-codegrid-discovermarket.vercel.app/discovermarket/:match*" },
+    { "source": "/forgeautomotive/cg_example", "destination": "https://ap-codegrid-forgeautomotive-cg.vercel.app/forgeautomotive/cg_example/" },
+    { "source": "/forgeautomotive/cg_example/", "destination": "https://ap-codegrid-forgeautomotive-cg.vercel.app/forgeautomotive/cg_example/" },
+    { "source": "/forgeautomotive/cg_example/:match*", "destination": "https://ap-codegrid-forgeautomotive-cg.vercel.app/forgeautomotive/cg_example/:match*" },
+    { "source": "/forgeautomotive", "destination": "https://ap-codegrid-forgeautomotive.vercel.app/forgeautomotive/" },
+    { "source": "/forgeautomotive/", "destination": "https://ap-codegrid-forgeautomotive.vercel.app/forgeautomotive/" },
+    { "source": "/forgeautomotive/:match*", "destination": "https://ap-codegrid-forgeautomotive.vercel.app/forgeautomotive/:match*" }
   ]
 }
