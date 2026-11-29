@@ -182,6 +182,8 @@ This starts 5 processes at once (via concurrently), each in its own labeled, col
 - kvs-studio-cg - kvs-studio/cg_example, at http://localhost:3219/kvs-studio/cg_example/
 - livespot360 - livespot360/mine, at http://localhost:3120/livespot360/
 - livespot360-cg - livespot360/cg_example, at http://localhost:3220/livespot360/cg_example/
+- lxlcreative - lxlcreative/mine, at http://localhost:3121/lxlcreative/
+- lxlcreative-cg - lxlcreative/cg_example, at http://localhost:3221/lxlcreative/cg_example/
 
 Open http://localhost:8080 and click a project link - the homepage detects it's running
 locally and automatically points each link at that zone's dev server above, instead of the
@@ -223,6 +225,8 @@ production-only or Vercel-only issue. If clicking a nav link locally lands on a 
 | ap-codegrid-sticky-cg | tutorials/sticky-cards/cg_example/ | /sticky-cards/cg_example |
 | ap-codegrid-mubien | tutorials/mubien/mine/ | /mubien (Vite `base`) |
 | ap-codegrid-mubien-cg | tutorials/mubien/cg_example/ | /mubien/cg_example (Vite `base`) |
+| ap-codegrid-lxlcreative | tutorials/lxlcreative/mine/ | /lxlcreative (Vite `base`) |
+| ap-codegrid-lxlcreative-cg | tutorials/lxlcreative/cg_example/ | /lxlcreative/cg_example (Vite `base`) |
 | ap-codegrid-livespot360 | tutorials/livespot360/mine/ | /livespot360 (Vite `base`) |
 | ap-codegrid-livespot360-cg | tutorials/livespot360/cg_example/ | /livespot360/cg_example (Vite `base`) |
 | ap-codegrid-kvs-studio | tutorials/kvs-studio/mine/ | /kvs-studio (Vite `base`) |
