@@ -295,6 +295,20 @@
     { "source": "/steelworks/cg_example/:match*", "destination": "https://ap-codegrid-steelworks-cg.vercel.app/steelworks/cg_example/:match*" },
     { "source": "/steelworks", "destination": "https://ap-codegrid-steelworks.vercel.app/steelworks/" },
     { "source": "/steelworks/", "destination": "https://ap-codegrid-steelworks.vercel.app/steelworks/" },
-    { "source": "/steelworks/:match*", "destination": "https://ap-codegrid-steelworks.vercel.app/steelworks/:match*" }
+    { "source": "/steelworks/:match*", "destination": "https://ap-codegrid-steelworks.vercel.app/steelworks/:match*" },
+    { "source": "/view-transition/cg_example/info", "destination": "https://ap-codegrid-view-transition-cg.vercel.app/view-transition/cg_example/info" },
+    { "source": "/view-transition/cg_example/info/", "destination": "https://ap-codegrid-view-transition-cg.vercel.app/view-transition/cg_example/info/" },
+    { "source": "/view-transition/cg_example/projects", "destination": "https://ap-codegrid-view-transition-cg.vercel.app/view-transition/cg_example/projects" },
+    { "source": "/view-transition/cg_example/projects/", "destination": "https://ap-codegrid-view-transition-cg.vercel.app/view-transition/cg_example/projects/" },
+    { "source": "/view-transition/cg_example", "destination": "https://ap-codegrid-view-transition-cg.vercel.app/view-transition/cg_example" },
+    { "source": "/view-transition/cg_example/", "destination": "https://ap-codegrid-view-transition-cg.vercel.app/view-transition/cg_example/" },
+    { "source": "/view-transition/cg_example/:match*", "destination": "https://ap-codegrid-view-transition-cg.vercel.app/view-transition/cg_example/:match*" },
+    { "source": "/view-transition/info", "destination": "https://ap-codegrid-view-transition.vercel.app/view-transition/info" },
+    { "source": "/view-transition/info/", "destination": "https://ap-codegrid-view-transition.vercel.app/view-transition/info/" },
+    { "source": "/view-transition/projects", "destination": "https://ap-codegrid-view-transition.vercel.app/view-transition/projects" },
+    { "source": "/view-transition/projects/", "destination": "https://ap-codegrid-view-transition.vercel.app/view-transition/projects/" },
+    { "source": "/view-transition", "destination": "https://ap-codegrid-view-transition.vercel.app/view-transition" },
+    { "source": "/view-transition/", "destination": "https://ap-codegrid-view-transition.vercel.app/view-transition/" },
+    { "source": "/view-transition/:match*", "destination": "https://ap-codegrid-view-transition.vercel.app/view-transition/:match*" }
   ]
 }
