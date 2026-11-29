@@ -87,6 +87,24 @@
     { "source": "/nextjs-sticky-cards/cg_example/:match*", "destination": "https://ap-codegrid-nextjs-sticky-cards-cg.vercel.app/nextjs-sticky-cards/cg_example/:match*" },
     { "source": "/nextjs-sticky-cards", "destination": "https://ap-codegrid-nextjs-sticky-cards.vercel.app/nextjs-sticky-cards" },
     { "source": "/nextjs-sticky-cards/", "destination": "https://ap-codegrid-nextjs-sticky-cards.vercel.app/nextjs-sticky-cards/" },
-    { "source": "/nextjs-sticky-cards/:match*", "destination": "https://ap-codegrid-nextjs-sticky-cards.vercel.app/nextjs-sticky-cards/:match*" }
+    { "source": "/nextjs-sticky-cards/:match*", "destination": "https://ap-codegrid-nextjs-sticky-cards.vercel.app/nextjs-sticky-cards/:match*" },
+    { "source": "/block-reveal/cg_example/colony", "destination": "https://ap-codegrid-block-reveal-cg.vercel.app/block-reveal/cg_example/colony" },
+    { "source": "/block-reveal/cg_example/colony/", "destination": "https://ap-codegrid-block-reveal-cg.vercel.app/block-reveal/cg_example/colony/" },
+    { "source": "/block-reveal/cg_example/gateway", "destination": "https://ap-codegrid-block-reveal-cg.vercel.app/block-reveal/cg_example/gateway" },
+    { "source": "/block-reveal/cg_example/gateway/", "destination": "https://ap-codegrid-block-reveal-cg.vercel.app/block-reveal/cg_example/gateway/" },
+    { "source": "/block-reveal/cg_example/station", "destination": "https://ap-codegrid-block-reveal-cg.vercel.app/block-reveal/cg_example/station" },
+    { "source": "/block-reveal/cg_example/station/", "destination": "https://ap-codegrid-block-reveal-cg.vercel.app/block-reveal/cg_example/station/" },
+    { "source": "/block-reveal/cg_example", "destination": "https://ap-codegrid-block-reveal-cg.vercel.app/block-reveal/cg_example" },
+    { "source": "/block-reveal/cg_example/", "destination": "https://ap-codegrid-block-reveal-cg.vercel.app/block-reveal/cg_example/" },
+    { "source": "/block-reveal/cg_example/:match*", "destination": "https://ap-codegrid-block-reveal-cg.vercel.app/block-reveal/cg_example/:match*" },
+    { "source": "/block-reveal/colony", "destination": "https://ap-codegrid-block-reveal.vercel.app/block-reveal/colony" },
+    { "source": "/block-reveal/colony/", "destination": "https://ap-codegrid-block-reveal.vercel.app/block-reveal/colony/" },
+    { "source": "/block-reveal/gateway", "destination": "https://ap-codegrid-block-reveal.vercel.app/block-reveal/gateway" },
+    { "source": "/block-reveal/gateway/", "destination": "https://ap-codegrid-block-reveal.vercel.app/block-reveal/gateway/" },
+    { "source": "/block-reveal/station", "destination": "https://ap-codegrid-block-reveal.vercel.app/block-reveal/station" },
+    { "source": "/block-reveal/station/", "destination": "https://ap-codegrid-block-reveal.vercel.app/block-reveal/station/" },
+    { "source": "/block-reveal", "destination": "https://ap-codegrid-block-reveal.vercel.app/block-reveal" },
+    { "source": "/block-reveal/", "destination": "https://ap-codegrid-block-reveal.vercel.app/block-reveal/" },
+    { "source": "/block-reveal/:match*", "destination": "https://ap-codegrid-block-reveal.vercel.app/block-reveal/:match*" }
   ]
 }

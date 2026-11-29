@@ -146,6 +146,8 @@ This starts 5 processes at once (via concurrently), each in its own labeled, col
 - parallax-cg - parallax/cg_example, at http://localhost:3201/parallax/cg_example/
 - nextjs-sticky-cards - nextjs-sticky-cards/mine, at http://localhost:3102/nextjs-sticky-cards/
 - nextjs-sticky-cards-cg - nextjs-sticky-cards/cg_example, at http://localhost:3202/nextjs-sticky-cards/cg_example/
+- block-reveal - block-reveal/mine, at http://localhost:3103/block-reveal/
+- block-reveal-cg - block-reveal/cg_example, at http://localhost:3203/block-reveal/cg_example/
 
 Open http://localhost:8080 and click a project link - the homepage detects it's running
 locally and automatically points each link at that zone's dev server above, instead of the
@@ -187,6 +189,8 @@ production-only or Vercel-only issue. If clicking a nav link locally lands on a 
 | ap-codegrid-sticky-cg | tutorials/sticky-cards/cg_example/ | /sticky-cards/cg_example |
 | ap-codegrid-mubien | tutorials/mubien/mine/ | /mubien (Vite `base`) |
 | ap-codegrid-mubien-cg | tutorials/mubien/cg_example/ | /mubien/cg_example (Vite `base`) |
+| ap-codegrid-block-reveal | tutorials/block-reveal/mine/ | /block-reveal (basePath) |
+| ap-codegrid-block-reveal-cg | tutorials/block-reveal/cg_example/ | /block-reveal/cg_example (basePath) |
 | ap-codegrid-nextjs-sticky-cards | tutorials/nextjs-sticky-cards/mine/ | /nextjs-sticky-cards (basePath) |
 | ap-codegrid-nextjs-sticky-cards-cg | tutorials/nextjs-sticky-cards/cg_example/ | /nextjs-sticky-cards/cg_example (basePath) |
 | ap-codegrid-parallax | tutorials/parallax/mine/ | /parallax (basePath) |
