@@ -221,6 +221,12 @@
     { "source": "/lxlcreative/cg_example/:match*", "destination": "https://ap-codegrid-lxlcreative-cg.vercel.app/lxlcreative/cg_example/:match*" },
     { "source": "/lxlcreative", "destination": "https://ap-codegrid-lxlcreative.vercel.app/lxlcreative/" },
     { "source": "/lxlcreative/", "destination": "https://ap-codegrid-lxlcreative.vercel.app/lxlcreative/" },
-    { "source": "/lxlcreative/:match*", "destination": "https://ap-codegrid-lxlcreative.vercel.app/lxlcreative/:match*" }
+    { "source": "/lxlcreative/:match*", "destination": "https://ap-codegrid-lxlcreative.vercel.app/lxlcreative/:match*" },
+    { "source": "/maximatherapy/cg_example", "destination": "https://ap-codegrid-maximatherapy-cg.vercel.app/maximatherapy/cg_example/" },
+    { "source": "/maximatherapy/cg_example/", "destination": "https://ap-codegrid-maximatherapy-cg.vercel.app/maximatherapy/cg_example/" },
+    { "source": "/maximatherapy/cg_example/:match*", "destination": "https://ap-codegrid-maximatherapy-cg.vercel.app/maximatherapy/cg_example/:match*" },
+    { "source": "/maximatherapy", "destination": "https://ap-codegrid-maximatherapy.vercel.app/maximatherapy/" },
+    { "source": "/maximatherapy/", "destination": "https://ap-codegrid-maximatherapy.vercel.app/maximatherapy/" },
+    { "source": "/maximatherapy/:match*", "destination": "https://ap-codegrid-maximatherapy.vercel.app/maximatherapy/:match*" }
   ]
 }
