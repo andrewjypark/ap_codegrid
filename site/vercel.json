@@ -129,6 +129,12 @@
     { "source": "/cominvi-menu/cg_example/:match*", "destination": "https://ap-codegrid-cominvi-menu-cg.vercel.app/cominvi-menu/cg_example/:match*" },
     { "source": "/cominvi-menu", "destination": "https://ap-codegrid-cominvi-menu.vercel.app/cominvi-menu/" },
     { "source": "/cominvi-menu/", "destination": "https://ap-codegrid-cominvi-menu.vercel.app/cominvi-menu/" },
-    { "source": "/cominvi-menu/:match*", "destination": "https://ap-codegrid-cominvi-menu.vercel.app/cominvi-menu/:match*" }
+    { "source": "/cominvi-menu/:match*", "destination": "https://ap-codegrid-cominvi-menu.vercel.app/cominvi-menu/:match*" },
+    { "source": "/cominvi-menu-next/cg_example", "destination": "https://ap-codegrid-cominvi-menu-next-cg.vercel.app/cominvi-menu-next/cg_example" },
+    { "source": "/cominvi-menu-next/cg_example/", "destination": "https://ap-codegrid-cominvi-menu-next-cg.vercel.app/cominvi-menu-next/cg_example/" },
+    { "source": "/cominvi-menu-next/cg_example/:match*", "destination": "https://ap-codegrid-cominvi-menu-next-cg.vercel.app/cominvi-menu-next/cg_example/:match*" },
+    { "source": "/cominvi-menu-next", "destination": "https://ap-codegrid-cominvi-menu-next.vercel.app/cominvi-menu-next" },
+    { "source": "/cominvi-menu-next/", "destination": "https://ap-codegrid-cominvi-menu-next.vercel.app/cominvi-menu-next/" },
+    { "source": "/cominvi-menu-next/:match*", "destination": "https://ap-codegrid-cominvi-menu-next.vercel.app/cominvi-menu-next/:match*" }
   ]
 }
