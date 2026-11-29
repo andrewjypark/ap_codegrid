@@ -69,6 +69,12 @@
     { "source": "/followart/cg_example/:match*", "destination": "https://ap-codegrid-followart-cg.vercel.app/followart/cg_example/:match*" },
     { "source": "/followart", "destination": "https://ap-codegrid-followart.vercel.app/followart" },
     { "source": "/followart/", "destination": "https://ap-codegrid-followart.vercel.app/followart/" },
-    { "source": "/followart/:match*", "destination": "https://ap-codegrid-followart.vercel.app/followart/:match*" }
+    { "source": "/followart/:match*", "destination": "https://ap-codegrid-followart.vercel.app/followart/:match*" },
+    { "source": "/absolute-cards/cg_example", "destination": "https://ap-codegrid-absolute-cards-cg.vercel.app/absolute-cards/cg_example" },
+    { "source": "/absolute-cards/cg_example/", "destination": "https://ap-codegrid-absolute-cards-cg.vercel.app/absolute-cards/cg_example/" },
+    { "source": "/absolute-cards/cg_example/:match*", "destination": "https://ap-codegrid-absolute-cards-cg.vercel.app/absolute-cards/cg_example/:match*" },
+    { "source": "/absolute-cards", "destination": "https://ap-codegrid-absolute-cards.vercel.app/absolute-cards" },
+    { "source": "/absolute-cards/", "destination": "https://ap-codegrid-absolute-cards.vercel.app/absolute-cards/" },
+    { "source": "/absolute-cards/:match*", "destination": "https://ap-codegrid-absolute-cards.vercel.app/absolute-cards/:match*" }
   ]
 }
