@@ -81,6 +81,12 @@
     { "source": "/parallax/cg_example/:match*", "destination": "https://ap-codegrid-parallax-cg.vercel.app/parallax/cg_example/:match*" },
     { "source": "/parallax", "destination": "https://ap-codegrid-parallax.vercel.app/parallax" },
     { "source": "/parallax/", "destination": "https://ap-codegrid-parallax.vercel.app/parallax/" },
-    { "source": "/parallax/:match*", "destination": "https://ap-codegrid-parallax.vercel.app/parallax/:match*" }
+    { "source": "/parallax/:match*", "destination": "https://ap-codegrid-parallax.vercel.app/parallax/:match*" },
+    { "source": "/nextjs-sticky-cards/cg_example", "destination": "https://ap-codegrid-nextjs-sticky-cards-cg.vercel.app/nextjs-sticky-cards/cg_example" },
+    { "source": "/nextjs-sticky-cards/cg_example/", "destination": "https://ap-codegrid-nextjs-sticky-cards-cg.vercel.app/nextjs-sticky-cards/cg_example/" },
+    { "source": "/nextjs-sticky-cards/cg_example/:match*", "destination": "https://ap-codegrid-nextjs-sticky-cards-cg.vercel.app/nextjs-sticky-cards/cg_example/:match*" },
+    { "source": "/nextjs-sticky-cards", "destination": "https://ap-codegrid-nextjs-sticky-cards.vercel.app/nextjs-sticky-cards" },
+    { "source": "/nextjs-sticky-cards/", "destination": "https://ap-codegrid-nextjs-sticky-cards.vercel.app/nextjs-sticky-cards/" },
+    { "source": "/nextjs-sticky-cards/:match*", "destination": "https://ap-codegrid-nextjs-sticky-cards.vercel.app/nextjs-sticky-cards/:match*" }
   ]
 }
