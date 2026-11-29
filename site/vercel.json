@@ -51,6 +51,12 @@
     { "source": "/lacrapule/cg_example/:match*", "destination": "https://ap-codegrid-lacrapule-cg.vercel.app/lacrapule/cg_example/:match*" },
     { "source": "/lacrapule", "destination": "https://ap-codegrid-lacrapule.vercel.app/lacrapule/" },
     { "source": "/lacrapule/", "destination": "https://ap-codegrid-lacrapule.vercel.app/lacrapule/" },
-    { "source": "/lacrapule/:match*", "destination": "https://ap-codegrid-lacrapule.vercel.app/lacrapule/:match*" }
+    { "source": "/lacrapule/:match*", "destination": "https://ap-codegrid-lacrapule.vercel.app/lacrapule/:match*" },
+    { "source": "/laser/cg_example", "destination": "https://ap-codegrid-laser-cg.vercel.app/laser/cg_example/" },
+    { "source": "/laser/cg_example/", "destination": "https://ap-codegrid-laser-cg.vercel.app/laser/cg_example/" },
+    { "source": "/laser/cg_example/:match*", "destination": "https://ap-codegrid-laser-cg.vercel.app/laser/cg_example/:match*" },
+    { "source": "/laser", "destination": "https://ap-codegrid-laser.vercel.app/laser/" },
+    { "source": "/laser/", "destination": "https://ap-codegrid-laser.vercel.app/laser/" },
+    { "source": "/laser/:match*", "destination": "https://ap-codegrid-laser.vercel.app/laser/:match*" }
   ]
 }
