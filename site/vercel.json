@@ -197,6 +197,12 @@
     { "source": "/ilcapo/cg_example/:match*", "destination": "https://ap-codegrid-ilcapo-cg.vercel.app/ilcapo/cg_example/:match*" },
     { "source": "/ilcapo", "destination": "https://ap-codegrid-ilcapo.vercel.app/ilcapo/" },
     { "source": "/ilcapo/", "destination": "https://ap-codegrid-ilcapo.vercel.app/ilcapo/" },
-    { "source": "/ilcapo/:match*", "destination": "https://ap-codegrid-ilcapo.vercel.app/ilcapo/:match*" }
+    { "source": "/ilcapo/:match*", "destination": "https://ap-codegrid-ilcapo.vercel.app/ilcapo/:match*" },
+    { "source": "/ingamana/cg_example", "destination": "https://ap-codegrid-ingamana-cg.vercel.app/ingamana/cg_example" },
+    { "source": "/ingamana/cg_example/", "destination": "https://ap-codegrid-ingamana-cg.vercel.app/ingamana/cg_example/" },
+    { "source": "/ingamana/cg_example/:match*", "destination": "https://ap-codegrid-ingamana-cg.vercel.app/ingamana/cg_example/:match*" },
+    { "source": "/ingamana", "destination": "https://ap-codegrid-ingamana.vercel.app/ingamana" },
+    { "source": "/ingamana/", "destination": "https://ap-codegrid-ingamana.vercel.app/ingamana/" },
+    { "source": "/ingamana/:match*", "destination": "https://ap-codegrid-ingamana.vercel.app/ingamana/:match*" }
   ]
 }

@@ -1,0 +1,18 @@
+export const PROJECTS = [
+  { name: "Fieldnotes", year: 2020, img: `${process.env.NEXT_PUBLIC_BASE_PATH}/img1.jpg` },
+  { name: "Redline", year: 2021, img: `${process.env.NEXT_PUBLIC_BASE_PATH}/img2.jpg` },
+  { name: "Gallery Walk", year: 2019, img: `${process.env.NEXT_PUBLIC_BASE_PATH}/img3.jpg` },
+  { name: "Side Profile", year: 2022, img: `${process.env.NEXT_PUBLIC_BASE_PATH}/img4.jpg` },
+  { name: "Open Mic", year: 2023, img: `${process.env.NEXT_PUBLIC_BASE_PATH}/img5.jpg` },
+  { name: "Backboard", year: 2024, img: `${process.env.NEXT_PUBLIC_BASE_PATH}/img6.jpg` },
+  { name: "Afterglow", year: 2021, img: `${process.env.NEXT_PUBLIC_BASE_PATH}/img7.jpg` },
+  { name: "Hill House", year: 2020, img: `${process.env.NEXT_PUBLIC_BASE_PATH}/img8.jpg` },
+  { name: "Low Tide", year: 2018, img: `${process.env.NEXT_PUBLIC_BASE_PATH}/img9.jpg` },
+  { name: "Timepiece", year: 2019, img: `${process.env.NEXT_PUBLIC_BASE_PATH}/img10.jpg` },
+  { name: "Close Focus", year: 2022, img: `${process.env.NEXT_PUBLIC_BASE_PATH}/img11.jpg` },
+  { name: "Airframe", year: 2023, img: `${process.env.NEXT_PUBLIC_BASE_PATH}/img12.jpg` },
+  { name: "Hardcase", year: 2024, img: `${process.env.NEXT_PUBLIC_BASE_PATH}/img13.jpg` },
+  { name: "Deep Red", year: 2021, img: `${process.env.NEXT_PUBLIC_BASE_PATH}/img14.jpg` },
+  { name: "Fast Track", year: 2022, img: `${process.env.NEXT_PUBLIC_BASE_PATH}/img15.jpg` },
+  { name: "Night Shift", year: 2025, img: `${process.env.NEXT_PUBLIC_BASE_PATH}/img16.jpg` },
+];
