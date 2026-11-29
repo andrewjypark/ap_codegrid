@@ -111,6 +111,12 @@
     { "source": "/aminezegmou/cg_example/:match*", "destination": "https://ap-codegrid-aminezegmou-cg.vercel.app/aminezegmou/cg_example/:match*" },
     { "source": "/aminezegmou", "destination": "https://ap-codegrid-aminezegmou.vercel.app/aminezegmou/" },
     { "source": "/aminezegmou/", "destination": "https://ap-codegrid-aminezegmou.vercel.app/aminezegmou/" },
-    { "source": "/aminezegmou/:match*", "destination": "https://ap-codegrid-aminezegmou.vercel.app/aminezegmou/:match*" }
+    { "source": "/aminezegmou/:match*", "destination": "https://ap-codegrid-aminezegmou.vercel.app/aminezegmou/:match*" },
+    { "source": "/buckssauce/cg_example", "destination": "https://ap-codegrid-buckssauce-cg.vercel.app/buckssauce/cg_example/" },
+    { "source": "/buckssauce/cg_example/", "destination": "https://ap-codegrid-buckssauce-cg.vercel.app/buckssauce/cg_example/" },
+    { "source": "/buckssauce/cg_example/:match*", "destination": "https://ap-codegrid-buckssauce-cg.vercel.app/buckssauce/cg_example/:match*" },
+    { "source": "/buckssauce", "destination": "https://ap-codegrid-buckssauce.vercel.app/buckssauce/" },
+    { "source": "/buckssauce/", "destination": "https://ap-codegrid-buckssauce.vercel.app/buckssauce/" },
+    { "source": "/buckssauce/:match*", "destination": "https://ap-codegrid-buckssauce.vercel.app/buckssauce/:match*" }
   ]
 }
