@@ -315,6 +315,12 @@
     { "source": "/voku/cg_example/:match*", "destination": "https://ap-codegrid-voku-cg.vercel.app/voku/cg_example/:match*" },
     { "source": "/voku", "destination": "https://ap-codegrid-voku.vercel.app/voku/" },
     { "source": "/voku/", "destination": "https://ap-codegrid-voku.vercel.app/voku/" },
-    { "source": "/voku/:match*", "destination": "https://ap-codegrid-voku.vercel.app/voku/:match*" }
+    { "source": "/voku/:match*", "destination": "https://ap-codegrid-voku.vercel.app/voku/:match*" },
+    { "source": "/waabi/cg_example", "destination": "https://ap-codegrid-waabi-cg.vercel.app/waabi/cg_example/" },
+    { "source": "/waabi/cg_example/", "destination": "https://ap-codegrid-waabi-cg.vercel.app/waabi/cg_example/" },
+    { "source": "/waabi/cg_example/:match*", "destination": "https://ap-codegrid-waabi-cg.vercel.app/waabi/cg_example/:match*" },
+    { "source": "/waabi", "destination": "https://ap-codegrid-waabi.vercel.app/waabi/" },
+    { "source": "/waabi/", "destination": "https://ap-codegrid-waabi.vercel.app/waabi/" },
+    { "source": "/waabi/:match*", "destination": "https://ap-codegrid-waabi.vercel.app/waabi/:match*" }
   ]
 }
