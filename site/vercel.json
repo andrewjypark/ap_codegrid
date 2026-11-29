@@ -57,6 +57,12 @@
     { "source": "/laser/cg_example/:match*", "destination": "https://ap-codegrid-laser-cg.vercel.app/laser/cg_example/:match*" },
     { "source": "/laser", "destination": "https://ap-codegrid-laser.vercel.app/laser/" },
     { "source": "/laser/", "destination": "https://ap-codegrid-laser.vercel.app/laser/" },
-    { "source": "/laser/:match*", "destination": "https://ap-codegrid-laser.vercel.app/laser/:match*" }
+    { "source": "/laser/:match*", "destination": "https://ap-codegrid-laser.vercel.app/laser/:match*" },
+    { "source": "/aladesign/cg_example", "destination": "https://ap-codegrid-aladesign-cg.vercel.app/aladesign/cg_example/" },
+    { "source": "/aladesign/cg_example/", "destination": "https://ap-codegrid-aladesign-cg.vercel.app/aladesign/cg_example/" },
+    { "source": "/aladesign/cg_example/:match*", "destination": "https://ap-codegrid-aladesign-cg.vercel.app/aladesign/cg_example/:match*" },
+    { "source": "/aladesign", "destination": "https://ap-codegrid-aladesign.vercel.app/aladesign/" },
+    { "source": "/aladesign/", "destination": "https://ap-codegrid-aladesign.vercel.app/aladesign/" },
+    { "source": "/aladesign/:match*", "destination": "https://ap-codegrid-aladesign.vercel.app/aladesign/:match*" }
   ]
 }

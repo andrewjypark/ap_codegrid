@@ -2,8 +2,8 @@
   "name": "ap_codegrid",
   "private": true,
   "scripts": {
-    "setup": "npm install && npm install --prefix tutorials/obsidian/mine && npm install --prefix tutorials/obsidian/cg_example && npm install --prefix tutorials/sticky-cards/mine && npm install --prefix tutorials/sticky-cards/cg_example && npm install --prefix tutorials/mubien/mine && npm install --prefix tutorials/mubien/cg_example && npm install --prefix tutorials/telescope/mine && npm install --prefix tutorials/telescope/cg_example && npm install --prefix tutorials/ova/mine && npm install --prefix tutorials/ova/cg_example && npm install --prefix tutorials/lacrapule/mine && npm install --prefix tutorials/lacrapule/cg_example && npm install --prefix tutorials/laser/mine && npm install --prefix tutorials/laser/cg_example",
-    "dev": "concurrently -n site,obsidian,obsidian-cg,sticky,sticky-cg,mubien,mubien-cg,telescope,telescope-cg,ova,ova-cg,lacrapule,lacrapule-cg,laser,laser-cg -c blue,green,green,magenta,magenta,cyan,cyan,yellow,yellow,yellow,yellow,yellow,yellow,yellow,yellow \"npm:dev:site\" \"npm:dev:obsidian\" \"npm:dev:obsidian-cg\" \"npm:dev:sticky\" \"npm:dev:sticky-cg\" \"npm:dev:mubien\" \"npm:dev:mubien-cg\" \"npm:dev:telescope\" \"npm:dev:telescope-cg\" \"npm:dev:ova\" \"npm:dev:ova-cg\" \"npm:dev:lacrapule\" \"npm:dev:lacrapule-cg\" \"npm:dev:laser\" \"npm:dev:laser-cg\"",
+    "setup": "npm install && npm install --prefix tutorials/obsidian/mine && npm install --prefix tutorials/obsidian/cg_example && npm install --prefix tutorials/sticky-cards/mine && npm install --prefix tutorials/sticky-cards/cg_example && npm install --prefix tutorials/mubien/mine && npm install --prefix tutorials/mubien/cg_example && npm install --prefix tutorials/telescope/mine && npm install --prefix tutorials/telescope/cg_example && npm install --prefix tutorials/ova/mine && npm install --prefix tutorials/ova/cg_example && npm install --prefix tutorials/lacrapule/mine && npm install --prefix tutorials/lacrapule/cg_example && npm install --prefix tutorials/laser/mine && npm install --prefix tutorials/laser/cg_example && npm install --prefix tutorials/aladesign/mine && npm install --prefix tutorials/aladesign/cg_example",
+    "dev": "concurrently -n site,obsidian,obsidian-cg,sticky,sticky-cg,mubien,mubien-cg,telescope,telescope-cg,ova,ova-cg,lacrapule,lacrapule-cg,laser,laser-cg,aladesign,aladesign-cg -c blue,green,green,magenta,magenta,cyan,cyan,yellow,yellow,yellow,yellow,yellow,yellow,yellow,yellow,yellow,yellow \"npm:dev:site\" \"npm:dev:obsidian\" \"npm:dev:obsidian-cg\" \"npm:dev:sticky\" \"npm:dev:sticky-cg\" \"npm:dev:mubien\" \"npm:dev:mubien-cg\" \"npm:dev:telescope\" \"npm:dev:telescope-cg\" \"npm:dev:ova\" \"npm:dev:ova-cg\" \"npm:dev:lacrapule\" \"npm:dev:lacrapule-cg\" \"npm:dev:laser\" \"npm:dev:laser-cg\" \"npm:dev:aladesign\" \"npm:dev:aladesign-cg\"",
     "dev:site": "npx --yes live-server site --port=8080 --no-browser",
     "dev:obsidian": "cd tutorials/obsidian/mine && ./node_modules/.bin/next dev -p 3002",
     "dev:obsidian-cg": "cd tutorials/obsidian/cg_example && ./node_modules/.bin/next dev -p 3012",
@@ -18,7 +18,9 @@
     "dev:lacrapule": "cd tutorials/lacrapule/mine && ./node_modules/.bin/vite --port 3022 --strictPort",
     "dev:lacrapule-cg": "cd tutorials/lacrapule/cg_example && ./node_modules/.bin/vite --port 3032 --strictPort",
     "dev:laser": "cd tutorials/laser/mine && ./node_modules/.bin/vite --port 3023 --strictPort",
-    "dev:laser-cg": "cd tutorials/laser/cg_example && ./node_modules/.bin/vite --port 3033 --strictPort"
+    "dev:laser-cg": "cd tutorials/laser/cg_example && ./node_modules/.bin/vite --port 3033 --strictPort",
+    "dev:aladesign": "cd tutorials/aladesign/mine && ./node_modules/.bin/vite --port 3024 --strictPort",
+    "dev:aladesign-cg": "cd tutorials/aladesign/cg_example && ./node_modules/.bin/vite --port 3034 --strictPort"
   },
   "devDependencies": {
     "concurrently": "^9.1.0"
