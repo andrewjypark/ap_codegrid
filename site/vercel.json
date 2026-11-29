@@ -227,6 +227,12 @@
     { "source": "/maximatherapy/cg_example/:match*", "destination": "https://ap-codegrid-maximatherapy-cg.vercel.app/maximatherapy/cg_example/:match*" },
     { "source": "/maximatherapy", "destination": "https://ap-codegrid-maximatherapy.vercel.app/maximatherapy/" },
     { "source": "/maximatherapy/", "destination": "https://ap-codegrid-maximatherapy.vercel.app/maximatherapy/" },
-    { "source": "/maximatherapy/:match*", "destination": "https://ap-codegrid-maximatherapy.vercel.app/maximatherapy/:match*" }
+    { "source": "/maximatherapy/:match*", "destination": "https://ap-codegrid-maximatherapy.vercel.app/maximatherapy/:match*" },
+    { "source": "/accordion-frames/cg_example", "destination": "https://ap-codegrid-accordion-frames-cg.vercel.app/accordion-frames/cg_example" },
+    { "source": "/accordion-frames/cg_example/", "destination": "https://ap-codegrid-accordion-frames-cg.vercel.app/accordion-frames/cg_example/" },
+    { "source": "/accordion-frames/cg_example/:match*", "destination": "https://ap-codegrid-accordion-frames-cg.vercel.app/accordion-frames/cg_example/:match*" },
+    { "source": "/accordion-frames", "destination": "https://ap-codegrid-accordion-frames.vercel.app/accordion-frames" },
+    { "source": "/accordion-frames/", "destination": "https://ap-codegrid-accordion-frames.vercel.app/accordion-frames/" },
+    { "source": "/accordion-frames/:match*", "destination": "https://ap-codegrid-accordion-frames.vercel.app/accordion-frames/:match*" }
   ]
 }
