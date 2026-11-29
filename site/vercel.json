@@ -327,6 +327,12 @@
     { "source": "/zentry/cg_example/:match*", "destination": "https://ap-codegrid-zentry-cg.vercel.app/zentry/cg_example/:match*" },
     { "source": "/zentry", "destination": "https://ap-codegrid-zentry.vercel.app/zentry/" },
     { "source": "/zentry/", "destination": "https://ap-codegrid-zentry.vercel.app/zentry/" },
-    { "source": "/zentry/:match*", "destination": "https://ap-codegrid-zentry.vercel.app/zentry/:match*" }
+    { "source": "/zentry/:match*", "destination": "https://ap-codegrid-zentry.vercel.app/zentry/:match*" },
+    { "source": "/voltlites/cg_example", "destination": "https://ap-codegrid-voltlites-cg.vercel.app/voltlites/cg_example/" },
+    { "source": "/voltlites/cg_example/", "destination": "https://ap-codegrid-voltlites-cg.vercel.app/voltlites/cg_example/" },
+    { "source": "/voltlites/cg_example/:match*", "destination": "https://ap-codegrid-voltlites-cg.vercel.app/voltlites/cg_example/:match*" },
+    { "source": "/voltlites", "destination": "https://ap-codegrid-voltlites.vercel.app/voltlites/" },
+    { "source": "/voltlites/", "destination": "https://ap-codegrid-voltlites.vercel.app/voltlites/" },
+    { "source": "/voltlites/:match*", "destination": "https://ap-codegrid-voltlites.vercel.app/voltlites/:match*" }
   ]
 }

@@ -214,6 +214,8 @@ This starts 5 processes at once (via concurrently), each in its own labeled, col
 - waabi-cg - waabi/cg_example, at http://localhost:3235/waabi/cg_example/
 - zentry - zentry/mine, at http://localhost:3136/zentry/
 - zentry-cg - zentry/cg_example, at http://localhost:3236/zentry/cg_example/
+- voltlites - voltlites/mine, at http://localhost:3137/voltlites/
+- voltlites-cg - voltlites/cg_example, at http://localhost:3237/voltlites/cg_example/
 
 Open http://localhost:8080 and click a project link - the homepage detects it's running
 locally and automatically points each link at that zone's dev server above, instead of the
@@ -255,6 +257,8 @@ production-only or Vercel-only issue. If clicking a nav link locally lands on a 
 | ap-codegrid-sticky-cg | tutorials/sticky-cards/cg_example/ | /sticky-cards/cg_example |
 | ap-codegrid-mubien | tutorials/mubien/mine/ | /mubien (Vite `base`) |
 | ap-codegrid-mubien-cg | tutorials/mubien/cg_example/ | /mubien/cg_example (Vite `base`) |
+| ap-codegrid-voltlites | tutorials/voltlites/mine/ | /voltlites (Vite `base`) |
+| ap-codegrid-voltlites-cg | tutorials/voltlites/cg_example/ | /voltlites/cg_example (Vite `base`) |
 | ap-codegrid-zentry | tutorials/zentry/mine/ | /zentry (Vite `base`) |
 | ap-codegrid-zentry-cg | tutorials/zentry/cg_example/ | /zentry/cg_example (Vite `base`) |
 | ap-codegrid-waabi | tutorials/waabi/mine/ | /waabi (Vite `base`) |
