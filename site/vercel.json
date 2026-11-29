@@ -123,6 +123,12 @@
     { "source": "/circular-gallery/cg_example/:match*", "destination": "https://ap-codegrid-circular-gallery-cg.vercel.app/circular-gallery/cg_example/:match*" },
     { "source": "/circular-gallery", "destination": "https://ap-codegrid-circular-gallery.vercel.app/circular-gallery/" },
     { "source": "/circular-gallery/", "destination": "https://ap-codegrid-circular-gallery.vercel.app/circular-gallery/" },
-    { "source": "/circular-gallery/:match*", "destination": "https://ap-codegrid-circular-gallery.vercel.app/circular-gallery/:match*" }
+    { "source": "/circular-gallery/:match*", "destination": "https://ap-codegrid-circular-gallery.vercel.app/circular-gallery/:match*" },
+    { "source": "/cominvi-menu/cg_example", "destination": "https://ap-codegrid-cominvi-menu-cg.vercel.app/cominvi-menu/cg_example/" },
+    { "source": "/cominvi-menu/cg_example/", "destination": "https://ap-codegrid-cominvi-menu-cg.vercel.app/cominvi-menu/cg_example/" },
+    { "source": "/cominvi-menu/cg_example/:match*", "destination": "https://ap-codegrid-cominvi-menu-cg.vercel.app/cominvi-menu/cg_example/:match*" },
+    { "source": "/cominvi-menu", "destination": "https://ap-codegrid-cominvi-menu.vercel.app/cominvi-menu/" },
+    { "source": "/cominvi-menu/", "destination": "https://ap-codegrid-cominvi-menu.vercel.app/cominvi-menu/" },
+    { "source": "/cominvi-menu/:match*", "destination": "https://ap-codegrid-cominvi-menu.vercel.app/cominvi-menu/:match*" }
   ]
 }
