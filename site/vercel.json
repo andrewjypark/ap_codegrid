@@ -333,6 +333,12 @@
     { "source": "/voltlites/cg_example/:match*", "destination": "https://ap-codegrid-voltlites-cg.vercel.app/voltlites/cg_example/:match*" },
     { "source": "/voltlites", "destination": "https://ap-codegrid-voltlites.vercel.app/voltlites/" },
     { "source": "/voltlites/", "destination": "https://ap-codegrid-voltlites.vercel.app/voltlites/" },
-    { "source": "/voltlites/:match*", "destination": "https://ap-codegrid-voltlites.vercel.app/voltlites/:match*" }
+    { "source": "/voltlites/:match*", "destination": "https://ap-codegrid-voltlites.vercel.app/voltlites/:match*" },
+    { "source": "/next-carousel/cg_example", "destination": "https://ap-codegrid-next-carousel-cg.vercel.app/next-carousel/cg_example" },
+    { "source": "/next-carousel/cg_example/", "destination": "https://ap-codegrid-next-carousel-cg.vercel.app/next-carousel/cg_example/" },
+    { "source": "/next-carousel/cg_example/:match*", "destination": "https://ap-codegrid-next-carousel-cg.vercel.app/next-carousel/cg_example/:match*" },
+    { "source": "/next-carousel", "destination": "https://ap-codegrid-next-carousel.vercel.app/next-carousel" },
+    { "source": "/next-carousel/", "destination": "https://ap-codegrid-next-carousel.vercel.app/next-carousel/" },
+    { "source": "/next-carousel/:match*", "destination": "https://ap-codegrid-next-carousel.vercel.app/next-carousel/:match*" }
   ]
 }
