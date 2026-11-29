@@ -89,6 +89,17 @@ Each zone is a standalone app with its own package.json, node_modules, and next.
 5. **If the zone uses a page-transition library (anything that intercepts `<a>` clicks to animate between routes), read "Gotcha 0" below before wiring up its nav links.** This bit a real zone in this repo and the symptom looks exactly like a routing/hosting bug, but it isn't one.
 6. **For every actual page the zone has (not just its root), add an explicit literal rewrite rule pair to `site/vercel.json`** - see "Gotcha 1" below for why the wildcard catch-all alone is not enough, and follow its pattern exactly.
 
+### Vite (non-Next.js) zones
+
+`mubien` is a plain Vite + vanilla JS tutorial, not Next.js. The same zone rules apply, using Vite's
+equivalents: `vite.config.js` sets `base` (the basePath) and builds into `dist/<basePath>/` so the
+prefixed asset paths exist as real files on the zone's own domain (same idea as Gotcha 2's
+mirror script). Hand-written root-relative URLs in JS (like the `/work-N.jpg` image paths) need
+`import.meta.env.BASE_URL` prefixed manually. ap-ds-storybook is wired in through CSS `@import`s
+in `styles.css` plus `ap-ds-storybook/styles/viewport-sync.js` (the vanilla sibling of
+`<ViewportSync />`), with `data-theme` set on `<html>` in `index.html`. It's a single page, so
+`site/vercel.json` only needs root + wildcard rules for it.
+
 ## Local development (live-reloading dev servers)
 
 For day-to-day work you don't need to build anything - the root package.json runs the
@@ -115,6 +126,8 @@ This starts 5 processes at once (via concurrently), each in its own labeled, col
 - obsidian-cg - obsidian/cg_example, at http://localhost:3012/obsidian/cg_example/
 - sticky - sticky-cards/mine, at http://localhost:3000/sticky-cards/
 - sticky-cg - sticky-cards/cg_example, at http://localhost:3010/sticky-cards/cg_example/
+- mubien - mubien/mine, at http://localhost:3004/mubien/
+- mubien-cg - mubien/cg_example, at http://localhost:3014/mubien/cg_example/
 
 Open http://localhost:8080 and click a project link - the homepage detects it's running
 locally and automatically points each link at that zone's dev server above, instead of the
@@ -140,6 +153,8 @@ production-only or Vercel-only issue. If clicking a nav link locally lands on a 
 | ap-codegrid-obsidian-cg | tutorials/obsidian/cg_example/ | /obsidian/cg_example |
 | ap-codegrid-sticky | tutorials/sticky-cards/mine/ | /sticky-cards |
 | ap-codegrid-sticky-cg | tutorials/sticky-cards/cg_example/ | /sticky-cards/cg_example |
+| ap-codegrid-mubien | tutorials/mubien/mine/ | /mubien (Vite `base`) |
+| ap-codegrid-mubien-cg | tutorials/mubien/cg_example/ | /mubien/cg_example (Vite `base`) |
 
 site/vercel.json routes requests to the right zone: each path prefix is rewritten to that zone's own `*.vercel.app` domain, keeping the full prefixed path (not stripped) so it lines up with that zone's basePath. The homepage project itself serves `/` directly - no rewrite needed there. Rule order matters: a cg_example rule must come before its parent zone's catch-all rule, or the catch-all would swallow it first.
 

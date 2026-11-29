@@ -12,3 +12,6 @@
 .DS_Store
 *.log
 *.log
+
+# Vite zone build output (tutorials/*/*/dist)
+**/dist

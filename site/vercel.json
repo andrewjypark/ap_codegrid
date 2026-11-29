@@ -27,6 +27,12 @@
     { "source": "/sticky-cards/ap/", "destination": "https://ap-codegrid-sticky.vercel.app/sticky-cards/ap/" },
     { "source": "/sticky-cards", "destination": "https://ap-codegrid-sticky.vercel.app/sticky-cards" },
     { "source": "/sticky-cards/", "destination": "https://ap-codegrid-sticky.vercel.app/sticky-cards/" },
-    { "source": "/sticky-cards/:match*", "destination": "https://ap-codegrid-sticky.vercel.app/sticky-cards/:match*" }
+    { "source": "/sticky-cards/:match*", "destination": "https://ap-codegrid-sticky.vercel.app/sticky-cards/:match*" },
+    { "source": "/mubien/cg_example", "destination": "https://ap-codegrid-mubien-cg.vercel.app/mubien/cg_example/" },
+    { "source": "/mubien/cg_example/", "destination": "https://ap-codegrid-mubien-cg.vercel.app/mubien/cg_example/" },
+    { "source": "/mubien/cg_example/:match*", "destination": "https://ap-codegrid-mubien-cg.vercel.app/mubien/cg_example/:match*" },
+    { "source": "/mubien", "destination": "https://ap-codegrid-mubien.vercel.app/mubien/" },
+    { "source": "/mubien/", "destination": "https://ap-codegrid-mubien.vercel.app/mubien/" },
+    { "source": "/mubien/:match*", "destination": "https://ap-codegrid-mubien.vercel.app/mubien/:match*" }
   ]
 }
