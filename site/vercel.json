@@ -253,6 +253,12 @@
     { "source": "/text-reveal/cg_example/:match*", "destination": "https://ap-codegrid-text-reveal-cg.vercel.app/text-reveal/cg_example/:match*" },
     { "source": "/text-reveal", "destination": "https://ap-codegrid-text-reveal.vercel.app/text-reveal" },
     { "source": "/text-reveal/", "destination": "https://ap-codegrid-text-reveal.vercel.app/text-reveal/" },
-    { "source": "/text-reveal/:match*", "destination": "https://ap-codegrid-text-reveal.vercel.app/text-reveal/:match*" }
+    { "source": "/text-reveal/:match*", "destination": "https://ap-codegrid-text-reveal.vercel.app/text-reveal/:match*" },
+    { "source": "/otsuka/cg_example", "destination": "https://ap-codegrid-otsuka-cg.vercel.app/otsuka/cg_example/" },
+    { "source": "/otsuka/cg_example/", "destination": "https://ap-codegrid-otsuka-cg.vercel.app/otsuka/cg_example/" },
+    { "source": "/otsuka/cg_example/:match*", "destination": "https://ap-codegrid-otsuka-cg.vercel.app/otsuka/cg_example/:match*" },
+    { "source": "/otsuka", "destination": "https://ap-codegrid-otsuka.vercel.app/otsuka/" },
+    { "source": "/otsuka/", "destination": "https://ap-codegrid-otsuka.vercel.app/otsuka/" },
+    { "source": "/otsuka/:match*", "destination": "https://ap-codegrid-otsuka.vercel.app/otsuka/:match*" }
   ]
 }
