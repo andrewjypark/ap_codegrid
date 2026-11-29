@@ -171,6 +171,20 @@
     { "source": "/gooey-text/cg_example/:match*", "destination": "https://ap-codegrid-gooey-text-cg.vercel.app/gooey-text/cg_example/:match*" },
     { "source": "/gooey-text", "destination": "https://ap-codegrid-gooey-text.vercel.app/gooey-text" },
     { "source": "/gooey-text/", "destination": "https://ap-codegrid-gooey-text.vercel.app/gooey-text/" },
-    { "source": "/gooey-text/:match*", "destination": "https://ap-codegrid-gooey-text.vercel.app/gooey-text/:match*" }
+    { "source": "/gooey-text/:match*", "destination": "https://ap-codegrid-gooey-text.vercel.app/gooey-text/:match*" },
+    { "source": "/grid-shutter/cg_example/cascade", "destination": "https://ap-codegrid-grid-shutter-cg.vercel.app/grid-shutter/cg_example/cascade" },
+    { "source": "/grid-shutter/cg_example/cascade/", "destination": "https://ap-codegrid-grid-shutter-cg.vercel.app/grid-shutter/cg_example/cascade/" },
+    { "source": "/grid-shutter/cg_example/orbit", "destination": "https://ap-codegrid-grid-shutter-cg.vercel.app/grid-shutter/cg_example/orbit" },
+    { "source": "/grid-shutter/cg_example/orbit/", "destination": "https://ap-codegrid-grid-shutter-cg.vercel.app/grid-shutter/cg_example/orbit/" },
+    { "source": "/grid-shutter/cg_example", "destination": "https://ap-codegrid-grid-shutter-cg.vercel.app/grid-shutter/cg_example" },
+    { "source": "/grid-shutter/cg_example/", "destination": "https://ap-codegrid-grid-shutter-cg.vercel.app/grid-shutter/cg_example/" },
+    { "source": "/grid-shutter/cg_example/:match*", "destination": "https://ap-codegrid-grid-shutter-cg.vercel.app/grid-shutter/cg_example/:match*" },
+    { "source": "/grid-shutter/cascade", "destination": "https://ap-codegrid-grid-shutter.vercel.app/grid-shutter/cascade" },
+    { "source": "/grid-shutter/cascade/", "destination": "https://ap-codegrid-grid-shutter.vercel.app/grid-shutter/cascade/" },
+    { "source": "/grid-shutter/orbit", "destination": "https://ap-codegrid-grid-shutter.vercel.app/grid-shutter/orbit" },
+    { "source": "/grid-shutter/orbit/", "destination": "https://ap-codegrid-grid-shutter.vercel.app/grid-shutter/orbit/" },
+    { "source": "/grid-shutter", "destination": "https://ap-codegrid-grid-shutter.vercel.app/grid-shutter" },
+    { "source": "/grid-shutter/", "destination": "https://ap-codegrid-grid-shutter.vercel.app/grid-shutter/" },
+    { "source": "/grid-shutter/:match*", "destination": "https://ap-codegrid-grid-shutter.vercel.app/grid-shutter/:match*" }
   ]
 }
