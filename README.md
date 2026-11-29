@@ -142,6 +142,8 @@ This starts 5 processes at once (via concurrently), each in its own labeled, col
 - followart-cg - followart/cg_example, at http://localhost:3035/followart/cg_example/
 - absolute-cards - absolute-cards/mine, at http://localhost:3100/absolute-cards/
 - absolute-cards-cg - absolute-cards/cg_example, at http://localhost:3200/absolute-cards/cg_example/
+- parallax - parallax/mine, at http://localhost:3101/parallax/
+- parallax-cg - parallax/cg_example, at http://localhost:3201/parallax/cg_example/
 
 Open http://localhost:8080 and click a project link - the homepage detects it's running
 locally and automatically points each link at that zone's dev server above, instead of the
@@ -183,6 +185,8 @@ production-only or Vercel-only issue. If clicking a nav link locally lands on a 
 | ap-codegrid-sticky-cg | tutorials/sticky-cards/cg_example/ | /sticky-cards/cg_example |
 | ap-codegrid-mubien | tutorials/mubien/mine/ | /mubien (Vite `base`) |
 | ap-codegrid-mubien-cg | tutorials/mubien/cg_example/ | /mubien/cg_example (Vite `base`) |
+| ap-codegrid-parallax | tutorials/parallax/mine/ | /parallax (basePath) |
+| ap-codegrid-parallax-cg | tutorials/parallax/cg_example/ | /parallax/cg_example (basePath) |
 | ap-codegrid-absolute-cards | tutorials/absolute-cards/mine/ | /absolute-cards (basePath) |
 | ap-codegrid-absolute-cards-cg | tutorials/absolute-cards/cg_example/ | /absolute-cards/cg_example (basePath) |
 | ap-codegrid-followart | tutorials/followart/mine/ | /followart (basePath) |
