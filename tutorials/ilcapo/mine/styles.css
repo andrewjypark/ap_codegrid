@@ -1,0 +1,234 @@
+@import url("https://fonts.googleapis.com/css2?family=Cossette+Titre:wght@400;700&display=swap");
+
+/* ap-ds-storybook (same setup as obsidian/mine): tokens, base sheet,
+   core_dark fonts. Tokens resolve when data-theme (index.html) and data-viewport (viewport-sync.js, imported in script.js) are both on <html>. */
+@import "ap-ds-storybook/build/all-combinations/css/variables.css";
+@import "ap-ds-storybook/styles/base.css";
+@import "ap-ds-storybook/assets/fonts/twk-lausanne/twk-lausanne.css";
+@import "ap-ds-storybook/assets/fonts/twk-continental/twk-continental.css";
+@import "ap-ds-storybook/assets/fonts/novela/novela.css";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  /* original Codegrid values:
+  font-family: "Cossette Titre", sans-serif;
+  background-color: #000; */
+  background: var(--ap-tier-2-color-background-base);
+  color: var(--ap-tier-2-color-content-default);
+  font: var(--ap-tier-2-typography-body-default);
+}
+
+img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+h1,
+h3,
+h5,
+p {
+  text-transform: uppercase;
+  font-weight: 500;
+  letter-spacing: -2%;
+  line-height: 0.9;
+}
+
+h1 {
+  font-size: clamp(3rem, 5vw, 7rem);
+}
+
+h3 {
+  font-size: clamp(2rem, 4vw, 6rem);
+}
+
+h5 {
+  font-size: clamp(1.5rem, 3vw, 4.5rem);
+}
+
+p {
+  font-size: 1.25rem;
+}
+
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 2.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 2;
+}
+
+.nav-logo,
+.nav-toggler {
+  padding: 0.5rem;
+  color: #ff0000;
+  background-color: #000;
+  text-transform: uppercase;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.nav-logo p {
+  font-weight: bolder;
+}
+
+.menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100svh;
+  overflow-y: auto;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.menu-revealer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100svh;
+  display: flex;
+}
+
+.menu-revealer-left,
+.menu-revealer-right {
+  flex: 1;
+  height: 100%;
+  background-color: #ff0000;
+  will-change: background-color, clip-path;
+}
+
+.menu-revealer-left {
+  clip-path: polygon(0% 100%, 0% 0%, 0% 0%, 0% 100%);
+}
+
+.menu-revealer-right {
+  clip-path: polygon(100% 100%, 100% 0%, 100% 0%, 100% 100%);
+}
+
+.menu-container {
+  position: relative;
+  width: 100%;
+  padding: 2.5rem 2.5rem 10rem 2.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5rem;
+}
+
+.menu-logo {
+  width: 65%;
+  clip-path: polygon(100% 0%, 100% 0%, 0% 0%, 0% 0%);
+}
+
+.menu-logo img {
+  object-fit: contain;
+}
+
+.menu-items-list {
+  width: 85%;
+  margin: 0 auto;
+  padding: 2.5rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 7.5rem;
+}
+
+.menu-item {
+  display: flex;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.menu-item > div {
+  flex: 1;
+  display: flex;
+}
+
+.menu-item-index {
+  justify-content: center;
+  clip-path: polygon(0% 0%, 0% 100%, 0% 100%, 0% 0%);
+}
+
+.menu-item-media {
+  max-width: 600px;
+  aspect-ratio: 16/9;
+  clip-path: polygon(50% 50%, 50% 50%, 50% 50%, 50% 50%);
+  overflow: hidden;
+}
+
+.menu-item-copy {
+  flex-direction: column;
+  gap: 0.625rem;
+  clip-path: polygon(0% 0%, 0% 100%, 0% 100%, 0% 0%);
+}
+
+.menu-footer-logo {
+  width: 20rem;
+  clip-path: polygon(100% 0%, 100% 0%, 0% 0%, 0% 0%);
+}
+
+.menu-footer-logo img {
+  object-fit: contain;
+}
+
+.page {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100svh;
+  overflow: hidden;
+  overflow-y: auto;
+  will-change: scale;
+  z-index: 0;
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100svh;
+  padding: 2.5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url("/hero.jpg") no-repeat 50% 50%;
+  background-size: cover;
+  align-items: flex-end;
+  overflow: hidden;
+}
+
+.hero-logo {
+  width: 100%;
+}
+
+@media (max-width: 1000px) {
+  .menu-container {
+    padding: 10rem 2.5rem;
+  }
+
+  .menu-items-list {
+    width: 100%;
+  }
+
+  .menu-item {
+    flex-direction: column;
+  }
+
+  .menu-item-copy {
+    align-items: center;
+  }
+}

@@ -191,6 +191,12 @@
     { "source": "/creative-clutter/cg_example/:match*", "destination": "https://ap-codegrid-creative-clutter-cg.vercel.app/creative-clutter/cg_example/:match*" },
     { "source": "/creative-clutter", "destination": "https://ap-codegrid-creative-clutter.vercel.app/creative-clutter/" },
     { "source": "/creative-clutter/", "destination": "https://ap-codegrid-creative-clutter.vercel.app/creative-clutter/" },
-    { "source": "/creative-clutter/:match*", "destination": "https://ap-codegrid-creative-clutter.vercel.app/creative-clutter/:match*" }
+    { "source": "/creative-clutter/:match*", "destination": "https://ap-codegrid-creative-clutter.vercel.app/creative-clutter/:match*" },
+    { "source": "/ilcapo/cg_example", "destination": "https://ap-codegrid-ilcapo-cg.vercel.app/ilcapo/cg_example/" },
+    { "source": "/ilcapo/cg_example/", "destination": "https://ap-codegrid-ilcapo-cg.vercel.app/ilcapo/cg_example/" },
+    { "source": "/ilcapo/cg_example/:match*", "destination": "https://ap-codegrid-ilcapo-cg.vercel.app/ilcapo/cg_example/:match*" },
+    { "source": "/ilcapo", "destination": "https://ap-codegrid-ilcapo.vercel.app/ilcapo/" },
+    { "source": "/ilcapo/", "destination": "https://ap-codegrid-ilcapo.vercel.app/ilcapo/" },
+    { "source": "/ilcapo/:match*", "destination": "https://ap-codegrid-ilcapo.vercel.app/ilcapo/:match*" }
   ]
 }
