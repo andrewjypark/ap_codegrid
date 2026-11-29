@@ -209,6 +209,12 @@
     { "source": "/kvs-studio/cg_example/:match*", "destination": "https://ap-codegrid-kvs-studio-cg.vercel.app/kvs-studio/cg_example/:match*" },
     { "source": "/kvs-studio", "destination": "https://ap-codegrid-kvs-studio.vercel.app/kvs-studio/" },
     { "source": "/kvs-studio/", "destination": "https://ap-codegrid-kvs-studio.vercel.app/kvs-studio/" },
-    { "source": "/kvs-studio/:match*", "destination": "https://ap-codegrid-kvs-studio.vercel.app/kvs-studio/:match*" }
+    { "source": "/kvs-studio/:match*", "destination": "https://ap-codegrid-kvs-studio.vercel.app/kvs-studio/:match*" },
+    { "source": "/livespot360/cg_example", "destination": "https://ap-codegrid-livespot360-cg.vercel.app/livespot360/cg_example/" },
+    { "source": "/livespot360/cg_example/", "destination": "https://ap-codegrid-livespot360-cg.vercel.app/livespot360/cg_example/" },
+    { "source": "/livespot360/cg_example/:match*", "destination": "https://ap-codegrid-livespot360-cg.vercel.app/livespot360/cg_example/:match*" },
+    { "source": "/livespot360", "destination": "https://ap-codegrid-livespot360.vercel.app/livespot360/" },
+    { "source": "/livespot360/", "destination": "https://ap-codegrid-livespot360.vercel.app/livespot360/" },
+    { "source": "/livespot360/:match*", "destination": "https://ap-codegrid-livespot360.vercel.app/livespot360/:match*" }
   ]
 }
