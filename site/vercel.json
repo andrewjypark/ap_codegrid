@@ -247,6 +247,12 @@
     { "source": "/clip-mask/gateway/", "destination": "https://ap-codegrid-clip-mask.vercel.app/clip-mask/gateway/" },
     { "source": "/clip-mask", "destination": "https://ap-codegrid-clip-mask.vercel.app/clip-mask" },
     { "source": "/clip-mask/", "destination": "https://ap-codegrid-clip-mask.vercel.app/clip-mask/" },
-    { "source": "/clip-mask/:match*", "destination": "https://ap-codegrid-clip-mask.vercel.app/clip-mask/:match*" }
+    { "source": "/clip-mask/:match*", "destination": "https://ap-codegrid-clip-mask.vercel.app/clip-mask/:match*" },
+    { "source": "/text-reveal/cg_example", "destination": "https://ap-codegrid-text-reveal-cg.vercel.app/text-reveal/cg_example" },
+    { "source": "/text-reveal/cg_example/", "destination": "https://ap-codegrid-text-reveal-cg.vercel.app/text-reveal/cg_example/" },
+    { "source": "/text-reveal/cg_example/:match*", "destination": "https://ap-codegrid-text-reveal-cg.vercel.app/text-reveal/cg_example/:match*" },
+    { "source": "/text-reveal", "destination": "https://ap-codegrid-text-reveal.vercel.app/text-reveal" },
+    { "source": "/text-reveal/", "destination": "https://ap-codegrid-text-reveal.vercel.app/text-reveal/" },
+    { "source": "/text-reveal/:match*", "destination": "https://ap-codegrid-text-reveal.vercel.app/text-reveal/:match*" }
   ]
 }
