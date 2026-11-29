@@ -138,6 +138,8 @@ This starts 5 processes at once (via concurrently), each in its own labeled, col
 - laser-cg - laser/cg_example, at http://localhost:3033/laser/cg_example/
 - aladesign - aladesign/mine, at http://localhost:3024/aladesign/
 - aladesign-cg - aladesign/cg_example, at http://localhost:3034/aladesign/cg_example/
+- followart - followart/mine, at http://localhost:3025/followart/
+- followart-cg - followart/cg_example, at http://localhost:3035/followart/cg_example/
 
 Open http://localhost:8080 and click a project link - the homepage detects it's running
 locally and automatically points each link at that zone's dev server above, instead of the
@@ -165,6 +167,8 @@ production-only or Vercel-only issue. If clicking a nav link locally lands on a 
 | ap-codegrid-sticky-cg | tutorials/sticky-cards/cg_example/ | /sticky-cards/cg_example |
 | ap-codegrid-mubien | tutorials/mubien/mine/ | /mubien (Vite `base`) |
 | ap-codegrid-mubien-cg | tutorials/mubien/cg_example/ | /mubien/cg_example (Vite `base`) |
+| ap-codegrid-followart | tutorials/followart/mine/ | /followart (basePath) |
+| ap-codegrid-followart-cg | tutorials/followart/cg_example/ | /followart/cg_example (basePath) |
 | ap-codegrid-aladesign | tutorials/aladesign/mine/ | /aladesign (Vite `base`) |
 | ap-codegrid-aladesign-cg | tutorials/aladesign/cg_example/ | /aladesign/cg_example (Vite `base`) |
 | ap-codegrid-laser | tutorials/laser/mine/ | /laser (Vite `base`) |
