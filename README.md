@@ -208,6 +208,8 @@ This starts 5 processes at once (via concurrently), each in its own labeled, col
 - steelworks-cg - steelworks/cg_example, at http://localhost:3232/steelworks/cg_example/
 - view-transition - view-transition/mine, at http://localhost:3133/view-transition/
 - view-transition-cg - view-transition/cg_example, at http://localhost:3233/view-transition/cg_example/
+- voku - voku/mine, at http://localhost:3134/voku/
+- voku-cg - voku/cg_example, at http://localhost:3234/voku/cg_example/
 
 Open http://localhost:8080 and click a project link - the homepage detects it's running
 locally and automatically points each link at that zone's dev server above, instead of the
@@ -249,6 +251,8 @@ production-only or Vercel-only issue. If clicking a nav link locally lands on a 
 | ap-codegrid-sticky-cg | tutorials/sticky-cards/cg_example/ | /sticky-cards/cg_example |
 | ap-codegrid-mubien | tutorials/mubien/mine/ | /mubien (Vite `base`) |
 | ap-codegrid-mubien-cg | tutorials/mubien/cg_example/ | /mubien/cg_example (Vite `base`) |
+| ap-codegrid-voku | tutorials/voku/mine/ | /voku (Vite `base`) |
+| ap-codegrid-voku-cg | tutorials/voku/cg_example/ | /voku/cg_example (Vite `base`) |
 | ap-codegrid-view-transition | tutorials/view-transition/mine/ | /view-transition (basePath) |
 | ap-codegrid-view-transition-cg | tutorials/view-transition/cg_example/ | /view-transition/cg_example (basePath) |
 | ap-codegrid-steelworks | tutorials/steelworks/mine/ | /steelworks (Vite `base`) |

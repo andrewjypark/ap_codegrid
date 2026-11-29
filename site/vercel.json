@@ -309,6 +309,12 @@
     { "source": "/view-transition/projects/", "destination": "https://ap-codegrid-view-transition.vercel.app/view-transition/projects/" },
     { "source": "/view-transition", "destination": "https://ap-codegrid-view-transition.vercel.app/view-transition" },
     { "source": "/view-transition/", "destination": "https://ap-codegrid-view-transition.vercel.app/view-transition/" },
-    { "source": "/view-transition/:match*", "destination": "https://ap-codegrid-view-transition.vercel.app/view-transition/:match*" }
+    { "source": "/view-transition/:match*", "destination": "https://ap-codegrid-view-transition.vercel.app/view-transition/:match*" },
+    { "source": "/voku/cg_example", "destination": "https://ap-codegrid-voku-cg.vercel.app/voku/cg_example/" },
+    { "source": "/voku/cg_example/", "destination": "https://ap-codegrid-voku-cg.vercel.app/voku/cg_example/" },
+    { "source": "/voku/cg_example/:match*", "destination": "https://ap-codegrid-voku-cg.vercel.app/voku/cg_example/:match*" },
+    { "source": "/voku", "destination": "https://ap-codegrid-voku.vercel.app/voku/" },
+    { "source": "/voku/", "destination": "https://ap-codegrid-voku.vercel.app/voku/" },
+    { "source": "/voku/:match*", "destination": "https://ap-codegrid-voku.vercel.app/voku/:match*" }
   ]
 }
