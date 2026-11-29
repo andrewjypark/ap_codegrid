@@ -265,6 +265,12 @@
     { "source": "/overlay-menu/cg_example/:match*", "destination": "https://ap-codegrid-overlay-menu-cg.vercel.app/overlay-menu/cg_example/:match*" },
     { "source": "/overlay-menu", "destination": "https://ap-codegrid-overlay-menu.vercel.app/overlay-menu/" },
     { "source": "/overlay-menu/", "destination": "https://ap-codegrid-overlay-menu.vercel.app/overlay-menu/" },
-    { "source": "/overlay-menu/:match*", "destination": "https://ap-codegrid-overlay-menu.vercel.app/overlay-menu/:match*" }
+    { "source": "/overlay-menu/:match*", "destination": "https://ap-codegrid-overlay-menu.vercel.app/overlay-menu/:match*" },
+    { "source": "/page-curl/cg_example", "destination": "https://ap-codegrid-page-curl-cg.vercel.app/page-curl/cg_example/" },
+    { "source": "/page-curl/cg_example/", "destination": "https://ap-codegrid-page-curl-cg.vercel.app/page-curl/cg_example/" },
+    { "source": "/page-curl/cg_example/:match*", "destination": "https://ap-codegrid-page-curl-cg.vercel.app/page-curl/cg_example/:match*" },
+    { "source": "/page-curl", "destination": "https://ap-codegrid-page-curl.vercel.app/page-curl/" },
+    { "source": "/page-curl/", "destination": "https://ap-codegrid-page-curl.vercel.app/page-curl/" },
+    { "source": "/page-curl/:match*", "destination": "https://ap-codegrid-page-curl.vercel.app/page-curl/:match*" }
   ]
 }

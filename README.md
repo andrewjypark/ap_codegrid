@@ -196,6 +196,8 @@ This starts 5 processes at once (via concurrently), each in its own labeled, col
 - otsuka-cg - otsuka/cg_example, at http://localhost:3226/otsuka/cg_example/
 - overlay-menu - overlay-menu/mine, at http://localhost:3127/overlay-menu/
 - overlay-menu-cg - overlay-menu/cg_example, at http://localhost:3227/overlay-menu/cg_example/
+- page-curl - page-curl/mine, at http://localhost:3128/page-curl/
+- page-curl-cg - page-curl/cg_example, at http://localhost:3228/page-curl/cg_example/
 
 Open http://localhost:8080 and click a project link - the homepage detects it's running
 locally and automatically points each link at that zone's dev server above, instead of the
@@ -237,6 +239,8 @@ production-only or Vercel-only issue. If clicking a nav link locally lands on a 
 | ap-codegrid-sticky-cg | tutorials/sticky-cards/cg_example/ | /sticky-cards/cg_example |
 | ap-codegrid-mubien | tutorials/mubien/mine/ | /mubien (Vite `base`) |
 | ap-codegrid-mubien-cg | tutorials/mubien/cg_example/ | /mubien/cg_example (Vite `base`) |
+| ap-codegrid-page-curl | tutorials/page-curl/mine/ | /page-curl (Vite `base`) |
+| ap-codegrid-page-curl-cg | tutorials/page-curl/cg_example/ | /page-curl/cg_example (Vite `base`) |
 | ap-codegrid-overlay-menu | tutorials/overlay-menu/mine/ | /overlay-menu (Vite `base`) |
 | ap-codegrid-overlay-menu-cg | tutorials/overlay-menu/cg_example/ | /overlay-menu/cg_example (Vite `base`) |
 | ap-codegrid-otsuka | tutorials/otsuka/mine/ | /otsuka (Vite `base`) |
