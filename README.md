@@ -162,6 +162,8 @@ This starts 5 processes at once (via concurrently), each in its own labeled, col
 - crency-faq-cg - crency-faq/cg_example, at http://localhost:3209/crency-faq/cg_example/
 - danielkorr - danielkorr/mine, at http://localhost:3110/danielkorr/
 - danielkorr-cg - danielkorr/cg_example, at http://localhost:3210/danielkorr/cg_example/
+- discovermarket - discovermarket/mine, at http://localhost:3111/discovermarket/
+- discovermarket-cg - discovermarket/cg_example, at http://localhost:3211/discovermarket/cg_example/
 
 Open http://localhost:8080 and click a project link - the homepage detects it's running
 locally and automatically points each link at that zone's dev server above, instead of the
@@ -203,6 +205,8 @@ production-only or Vercel-only issue. If clicking a nav link locally lands on a 
 | ap-codegrid-sticky-cg | tutorials/sticky-cards/cg_example/ | /sticky-cards/cg_example |
 | ap-codegrid-mubien | tutorials/mubien/mine/ | /mubien (Vite `base`) |
 | ap-codegrid-mubien-cg | tutorials/mubien/cg_example/ | /mubien/cg_example (Vite `base`) |
+| ap-codegrid-discovermarket | tutorials/discovermarket/mine/ | /discovermarket (Vite `base`) |
+| ap-codegrid-discovermarket-cg | tutorials/discovermarket/cg_example/ | /discovermarket/cg_example (Vite `base`) |
 | ap-codegrid-danielkorr | tutorials/danielkorr/mine/ | /danielkorr (Vite `base`) |
 | ap-codegrid-danielkorr-cg | tutorials/danielkorr/cg_example/ | /danielkorr/cg_example (Vite `base`) |
 | ap-codegrid-crency-faq | tutorials/crency-faq/mine/ | /crency-faq (Vite `base`) |

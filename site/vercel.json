@@ -147,6 +147,12 @@
     { "source": "/danielkorr/cg_example/:match*", "destination": "https://ap-codegrid-danielkorr-cg.vercel.app/danielkorr/cg_example/:match*" },
     { "source": "/danielkorr", "destination": "https://ap-codegrid-danielkorr.vercel.app/danielkorr/" },
     { "source": "/danielkorr/", "destination": "https://ap-codegrid-danielkorr.vercel.app/danielkorr/" },
-    { "source": "/danielkorr/:match*", "destination": "https://ap-codegrid-danielkorr.vercel.app/danielkorr/:match*" }
+    { "source": "/danielkorr/:match*", "destination": "https://ap-codegrid-danielkorr.vercel.app/danielkorr/:match*" },
+    { "source": "/discovermarket/cg_example", "destination": "https://ap-codegrid-discovermarket-cg.vercel.app/discovermarket/cg_example/" },
+    { "source": "/discovermarket/cg_example/", "destination": "https://ap-codegrid-discovermarket-cg.vercel.app/discovermarket/cg_example/" },
+    { "source": "/discovermarket/cg_example/:match*", "destination": "https://ap-codegrid-discovermarket-cg.vercel.app/discovermarket/cg_example/:match*" },
+    { "source": "/discovermarket", "destination": "https://ap-codegrid-discovermarket.vercel.app/discovermarket/" },
+    { "source": "/discovermarket/", "destination": "https://ap-codegrid-discovermarket.vercel.app/discovermarket/" },
+    { "source": "/discovermarket/:match*", "destination": "https://ap-codegrid-discovermarket.vercel.app/discovermarket/:match*" }
   ]
 }
