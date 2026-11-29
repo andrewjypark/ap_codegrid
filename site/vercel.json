@@ -345,6 +345,12 @@
     { "source": "/vinyl-cover/cg_example/:match*", "destination": "https://ap-codegrid-vinyl-cover-cg.vercel.app/vinyl-cover/cg_example/:match*" },
     { "source": "/vinyl-cover", "destination": "https://ap-codegrid-vinyl-cover.vercel.app/vinyl-cover" },
     { "source": "/vinyl-cover/", "destination": "https://ap-codegrid-vinyl-cover.vercel.app/vinyl-cover/" },
-    { "source": "/vinyl-cover/:match*", "destination": "https://ap-codegrid-vinyl-cover.vercel.app/vinyl-cover/:match*" }
+    { "source": "/vinyl-cover/:match*", "destination": "https://ap-codegrid-vinyl-cover.vercel.app/vinyl-cover/:match*" },
+    { "source": "/oshane-howard/cg_example", "destination": "https://ap-codegrid-oshane-howard-cg.vercel.app/oshane-howard/cg_example/" },
+    { "source": "/oshane-howard/cg_example/", "destination": "https://ap-codegrid-oshane-howard-cg.vercel.app/oshane-howard/cg_example/" },
+    { "source": "/oshane-howard/cg_example/:match*", "destination": "https://ap-codegrid-oshane-howard-cg.vercel.app/oshane-howard/cg_example/:match*" },
+    { "source": "/oshane-howard", "destination": "https://ap-codegrid-oshane-howard.vercel.app/oshane-howard/" },
+    { "source": "/oshane-howard/", "destination": "https://ap-codegrid-oshane-howard.vercel.app/oshane-howard/" },
+    { "source": "/oshane-howard/:match*", "destination": "https://ap-codegrid-oshane-howard.vercel.app/oshane-howard/:match*" }
   ]
 }
