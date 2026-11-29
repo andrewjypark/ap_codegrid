@@ -45,6 +45,12 @@
     { "source": "/ova/cg_example/:match*", "destination": "https://ap-codegrid-ova-cg.vercel.app/ova/cg_example/:match*" },
     { "source": "/ova", "destination": "https://ap-codegrid-ova.vercel.app/ova/" },
     { "source": "/ova/", "destination": "https://ap-codegrid-ova.vercel.app/ova/" },
-    { "source": "/ova/:match*", "destination": "https://ap-codegrid-ova.vercel.app/ova/:match*" }
+    { "source": "/ova/:match*", "destination": "https://ap-codegrid-ova.vercel.app/ova/:match*" },
+    { "source": "/lacrapule/cg_example", "destination": "https://ap-codegrid-lacrapule-cg.vercel.app/lacrapule/cg_example/" },
+    { "source": "/lacrapule/cg_example/", "destination": "https://ap-codegrid-lacrapule-cg.vercel.app/lacrapule/cg_example/" },
+    { "source": "/lacrapule/cg_example/:match*", "destination": "https://ap-codegrid-lacrapule-cg.vercel.app/lacrapule/cg_example/:match*" },
+    { "source": "/lacrapule", "destination": "https://ap-codegrid-lacrapule.vercel.app/lacrapule/" },
+    { "source": "/lacrapule/", "destination": "https://ap-codegrid-lacrapule.vercel.app/lacrapule/" },
+    { "source": "/lacrapule/:match*", "destination": "https://ap-codegrid-lacrapule.vercel.app/lacrapule/:match*" }
   ]
 }
