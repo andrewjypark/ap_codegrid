@@ -168,6 +168,8 @@ This starts 5 processes at once (via concurrently), each in its own labeled, col
 - forgeautomotive-cg - forgeautomotive/cg_example, at http://localhost:3212/forgeautomotive/cg_example/
 - good-fella - good-fella/mine, at http://localhost:3113/good-fella/
 - good-fella-cg - good-fella/cg_example, at http://localhost:3213/good-fella/cg_example/
+- gooey-text - gooey-text/mine, at http://localhost:3114/gooey-text/
+- gooey-text-cg - gooey-text/cg_example, at http://localhost:3214/gooey-text/cg_example/
 
 Open http://localhost:8080 and click a project link - the homepage detects it's running
 locally and automatically points each link at that zone's dev server above, instead of the
@@ -209,6 +211,8 @@ production-only or Vercel-only issue. If clicking a nav link locally lands on a 
 | ap-codegrid-sticky-cg | tutorials/sticky-cards/cg_example/ | /sticky-cards/cg_example |
 | ap-codegrid-mubien | tutorials/mubien/mine/ | /mubien (Vite `base`) |
 | ap-codegrid-mubien-cg | tutorials/mubien/cg_example/ | /mubien/cg_example (Vite `base`) |
+| ap-codegrid-gooey-text | tutorials/gooey-text/mine/ | /gooey-text (basePath) |
+| ap-codegrid-gooey-text-cg | tutorials/gooey-text/cg_example/ | /gooey-text/cg_example (basePath) |
 | ap-codegrid-good-fella | tutorials/good-fella/mine/ | /good-fella (Vite `base`) |
 | ap-codegrid-good-fella-cg | tutorials/good-fella/cg_example/ | /good-fella/cg_example (Vite `base`) |
 | ap-codegrid-forgeautomotive | tutorials/forgeautomotive/mine/ | /forgeautomotive (Vite `base`) |

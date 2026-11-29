@@ -165,6 +165,12 @@
     { "source": "/good-fella/cg_example/:match*", "destination": "https://ap-codegrid-good-fella-cg.vercel.app/good-fella/cg_example/:match*" },
     { "source": "/good-fella", "destination": "https://ap-codegrid-good-fella.vercel.app/good-fella/" },
     { "source": "/good-fella/", "destination": "https://ap-codegrid-good-fella.vercel.app/good-fella/" },
-    { "source": "/good-fella/:match*", "destination": "https://ap-codegrid-good-fella.vercel.app/good-fella/:match*" }
+    { "source": "/good-fella/:match*", "destination": "https://ap-codegrid-good-fella.vercel.app/good-fella/:match*" },
+    { "source": "/gooey-text/cg_example", "destination": "https://ap-codegrid-gooey-text-cg.vercel.app/gooey-text/cg_example" },
+    { "source": "/gooey-text/cg_example/", "destination": "https://ap-codegrid-gooey-text-cg.vercel.app/gooey-text/cg_example/" },
+    { "source": "/gooey-text/cg_example/:match*", "destination": "https://ap-codegrid-gooey-text-cg.vercel.app/gooey-text/cg_example/:match*" },
+    { "source": "/gooey-text", "destination": "https://ap-codegrid-gooey-text.vercel.app/gooey-text" },
+    { "source": "/gooey-text/", "destination": "https://ap-codegrid-gooey-text.vercel.app/gooey-text/" },
+    { "source": "/gooey-text/:match*", "destination": "https://ap-codegrid-gooey-text.vercel.app/gooey-text/:match*" }
   ]
 }
