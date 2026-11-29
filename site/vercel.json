@@ -159,6 +159,12 @@
     { "source": "/forgeautomotive/cg_example/:match*", "destination": "https://ap-codegrid-forgeautomotive-cg.vercel.app/forgeautomotive/cg_example/:match*" },
     { "source": "/forgeautomotive", "destination": "https://ap-codegrid-forgeautomotive.vercel.app/forgeautomotive/" },
     { "source": "/forgeautomotive/", "destination": "https://ap-codegrid-forgeautomotive.vercel.app/forgeautomotive/" },
-    { "source": "/forgeautomotive/:match*", "destination": "https://ap-codegrid-forgeautomotive.vercel.app/forgeautomotive/:match*" }
+    { "source": "/forgeautomotive/:match*", "destination": "https://ap-codegrid-forgeautomotive.vercel.app/forgeautomotive/:match*" },
+    { "source": "/good-fella/cg_example", "destination": "https://ap-codegrid-good-fella-cg.vercel.app/good-fella/cg_example/" },
+    { "source": "/good-fella/cg_example/", "destination": "https://ap-codegrid-good-fella-cg.vercel.app/good-fella/cg_example/" },
+    { "source": "/good-fella/cg_example/:match*", "destination": "https://ap-codegrid-good-fella-cg.vercel.app/good-fella/cg_example/:match*" },
+    { "source": "/good-fella", "destination": "https://ap-codegrid-good-fella.vercel.app/good-fella/" },
+    { "source": "/good-fella/", "destination": "https://ap-codegrid-good-fella.vercel.app/good-fella/" },
+    { "source": "/good-fella/:match*", "destination": "https://ap-codegrid-good-fella.vercel.app/good-fella/:match*" }
   ]
 }
