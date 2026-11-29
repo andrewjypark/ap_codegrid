@@ -188,6 +188,8 @@ This starts 5 processes at once (via concurrently), each in its own labeled, col
 - maximatherapy-cg - maximatherapy/cg_example, at http://localhost:3222/maximatherapy/cg_example/
 - accordion-frames - accordion-frames/mine, at http://localhost:3123/accordion-frames/
 - accordion-frames-cg - accordion-frames/cg_example, at http://localhost:3223/accordion-frames/cg_example/
+- clip-mask - clip-mask/mine, at http://localhost:3124/clip-mask/
+- clip-mask-cg - clip-mask/cg_example, at http://localhost:3224/clip-mask/cg_example/
 
 Open http://localhost:8080 and click a project link - the homepage detects it's running
 locally and automatically points each link at that zone's dev server above, instead of the
@@ -229,6 +231,8 @@ production-only or Vercel-only issue. If clicking a nav link locally lands on a 
 | ap-codegrid-sticky-cg | tutorials/sticky-cards/cg_example/ | /sticky-cards/cg_example |
 | ap-codegrid-mubien | tutorials/mubien/mine/ | /mubien (Vite `base`) |
 | ap-codegrid-mubien-cg | tutorials/mubien/cg_example/ | /mubien/cg_example (Vite `base`) |
+| ap-codegrid-clip-mask | tutorials/clip-mask/mine/ | /clip-mask (basePath) |
+| ap-codegrid-clip-mask-cg | tutorials/clip-mask/cg_example/ | /clip-mask/cg_example (basePath) |
 | ap-codegrid-accordion-frames | tutorials/accordion-frames/mine/ | /accordion-frames (basePath) |
 | ap-codegrid-accordion-frames-cg | tutorials/accordion-frames/cg_example/ | /accordion-frames/cg_example (basePath) |
 | ap-codegrid-maximatherapy | tutorials/maximatherapy/mine/ | /maximatherapy (Vite `base`) |

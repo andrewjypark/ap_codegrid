@@ -233,6 +233,20 @@
     { "source": "/accordion-frames/cg_example/:match*", "destination": "https://ap-codegrid-accordion-frames-cg.vercel.app/accordion-frames/cg_example/:match*" },
     { "source": "/accordion-frames", "destination": "https://ap-codegrid-accordion-frames.vercel.app/accordion-frames" },
     { "source": "/accordion-frames/", "destination": "https://ap-codegrid-accordion-frames.vercel.app/accordion-frames/" },
-    { "source": "/accordion-frames/:match*", "destination": "https://ap-codegrid-accordion-frames.vercel.app/accordion-frames/:match*" }
+    { "source": "/accordion-frames/:match*", "destination": "https://ap-codegrid-accordion-frames.vercel.app/accordion-frames/:match*" },
+    { "source": "/clip-mask/cg_example/colony", "destination": "https://ap-codegrid-clip-mask-cg.vercel.app/clip-mask/cg_example/colony" },
+    { "source": "/clip-mask/cg_example/colony/", "destination": "https://ap-codegrid-clip-mask-cg.vercel.app/clip-mask/cg_example/colony/" },
+    { "source": "/clip-mask/cg_example/gateway", "destination": "https://ap-codegrid-clip-mask-cg.vercel.app/clip-mask/cg_example/gateway" },
+    { "source": "/clip-mask/cg_example/gateway/", "destination": "https://ap-codegrid-clip-mask-cg.vercel.app/clip-mask/cg_example/gateway/" },
+    { "source": "/clip-mask/cg_example", "destination": "https://ap-codegrid-clip-mask-cg.vercel.app/clip-mask/cg_example" },
+    { "source": "/clip-mask/cg_example/", "destination": "https://ap-codegrid-clip-mask-cg.vercel.app/clip-mask/cg_example/" },
+    { "source": "/clip-mask/cg_example/:match*", "destination": "https://ap-codegrid-clip-mask-cg.vercel.app/clip-mask/cg_example/:match*" },
+    { "source": "/clip-mask/colony", "destination": "https://ap-codegrid-clip-mask.vercel.app/clip-mask/colony" },
+    { "source": "/clip-mask/colony/", "destination": "https://ap-codegrid-clip-mask.vercel.app/clip-mask/colony/" },
+    { "source": "/clip-mask/gateway", "destination": "https://ap-codegrid-clip-mask.vercel.app/clip-mask/gateway" },
+    { "source": "/clip-mask/gateway/", "destination": "https://ap-codegrid-clip-mask.vercel.app/clip-mask/gateway/" },
+    { "source": "/clip-mask", "destination": "https://ap-codegrid-clip-mask.vercel.app/clip-mask" },
+    { "source": "/clip-mask/", "destination": "https://ap-codegrid-clip-mask.vercel.app/clip-mask/" },
+    { "source": "/clip-mask/:match*", "destination": "https://ap-codegrid-clip-mask.vercel.app/clip-mask/:match*" }
   ]
 }
