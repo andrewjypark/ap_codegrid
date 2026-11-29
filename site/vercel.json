@@ -39,6 +39,12 @@
     { "source": "/telescope/cg_example/:match*", "destination": "https://ap-codegrid-telescope-cg.vercel.app/telescope/cg_example/:match*" },
     { "source": "/telescope", "destination": "https://ap-codegrid-telescope.vercel.app/telescope/" },
     { "source": "/telescope/", "destination": "https://ap-codegrid-telescope.vercel.app/telescope/" },
-    { "source": "/telescope/:match*", "destination": "https://ap-codegrid-telescope.vercel.app/telescope/:match*" }
+    { "source": "/telescope/:match*", "destination": "https://ap-codegrid-telescope.vercel.app/telescope/:match*" },
+    { "source": "/ova/cg_example", "destination": "https://ap-codegrid-ova-cg.vercel.app/ova/cg_example/" },
+    { "source": "/ova/cg_example/", "destination": "https://ap-codegrid-ova-cg.vercel.app/ova/cg_example/" },
+    { "source": "/ova/cg_example/:match*", "destination": "https://ap-codegrid-ova-cg.vercel.app/ova/cg_example/:match*" },
+    { "source": "/ova", "destination": "https://ap-codegrid-ova.vercel.app/ova/" },
+    { "source": "/ova/", "destination": "https://ap-codegrid-ova.vercel.app/ova/" },
+    { "source": "/ova/:match*", "destination": "https://ap-codegrid-ova.vercel.app/ova/:match*" }
   ]
 }

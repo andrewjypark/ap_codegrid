@@ -130,6 +130,8 @@ This starts 5 processes at once (via concurrently), each in its own labeled, col
 - mubien-cg - mubien/cg_example, at http://localhost:3014/mubien/cg_example/
 - telescope - telescope/mine, at http://localhost:3020/telescope/
 - telescope-cg - telescope/cg_example, at http://localhost:3030/telescope/cg_example/
+- ova - ova/mine, at http://localhost:3021/ova/
+- ova-cg - ova/cg_example, at http://localhost:3031/ova/cg_example/
 
 Open http://localhost:8080 and click a project link - the homepage detects it's running
 locally and automatically points each link at that zone's dev server above, instead of the
@@ -157,6 +159,8 @@ production-only or Vercel-only issue. If clicking a nav link locally lands on a 
 | ap-codegrid-sticky-cg | tutorials/sticky-cards/cg_example/ | /sticky-cards/cg_example |
 | ap-codegrid-mubien | tutorials/mubien/mine/ | /mubien (Vite `base`) |
 | ap-codegrid-mubien-cg | tutorials/mubien/cg_example/ | /mubien/cg_example (Vite `base`) |
+| ap-codegrid-ova | tutorials/ova/mine/ | /ova (Vite `base`) |
+| ap-codegrid-ova-cg | tutorials/ova/cg_example/ | /ova/cg_example (Vite `base`) |
 | ap-codegrid-telescope | tutorials/telescope/mine/ | /telescope (Vite `base`) |
 | ap-codegrid-telescope-cg | tutorials/telescope/cg_example/ | /telescope/cg_example (Vite `base`) |
 
