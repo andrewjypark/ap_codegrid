@@ -289,6 +289,12 @@
     { "source": "/ripple-slider/cg_example/:match*", "destination": "https://ap-codegrid-ripple-slider-cg.vercel.app/ripple-slider/cg_example/:match*" },
     { "source": "/ripple-slider", "destination": "https://ap-codegrid-ripple-slider.vercel.app/ripple-slider/" },
     { "source": "/ripple-slider/", "destination": "https://ap-codegrid-ripple-slider.vercel.app/ripple-slider/" },
-    { "source": "/ripple-slider/:match*", "destination": "https://ap-codegrid-ripple-slider.vercel.app/ripple-slider/:match*" }
+    { "source": "/ripple-slider/:match*", "destination": "https://ap-codegrid-ripple-slider.vercel.app/ripple-slider/:match*" },
+    { "source": "/steelworks/cg_example", "destination": "https://ap-codegrid-steelworks-cg.vercel.app/steelworks/cg_example/" },
+    { "source": "/steelworks/cg_example/", "destination": "https://ap-codegrid-steelworks-cg.vercel.app/steelworks/cg_example/" },
+    { "source": "/steelworks/cg_example/:match*", "destination": "https://ap-codegrid-steelworks-cg.vercel.app/steelworks/cg_example/:match*" },
+    { "source": "/steelworks", "destination": "https://ap-codegrid-steelworks.vercel.app/steelworks/" },
+    { "source": "/steelworks/", "destination": "https://ap-codegrid-steelworks.vercel.app/steelworks/" },
+    { "source": "/steelworks/:match*", "destination": "https://ap-codegrid-steelworks.vercel.app/steelworks/:match*" }
   ]
 }
