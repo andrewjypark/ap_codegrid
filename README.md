@@ -158,6 +158,20 @@ production-only or Vercel-only issue. If clicking a nav link locally lands on a 
 
 ## Deployment
 
+> **Update (Nov 2026): pushing does not deploy anymore.** Deploy-on-push is turned off for every
+> `ap-codegrid*` Vercel project, because Vercel's Hobby plan counts each push as a deployment for
+> *every* project connected to the repo (even ones whose Ignored Build Step skips the build), and
+> with ~60 projects one push would hit the 100-deployments/day cap. After pushing, deploy what you
+> changed from the repo root:
+>
+> ```
+> npm run deploy -- <slug>             # both zones of a tutorial
+> npm run deploy -- <slug> mine        # just one zone
+> npm run deploy -- site               # the homepage, after any site/ change (e.g. vercel.json)
+> ```
+>
+> Everything below about "auto-deploying on every push" describes the original setup.
+
 5 Vercel projects, all pointed at this same GitHub repo (different "Root Directory" per project), each auto-deploying on every push to main:
 
 | Vercel project | Root directory | basePath |

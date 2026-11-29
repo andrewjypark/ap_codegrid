@@ -24,7 +24,8 @@
     "dev:followart": "cd tutorials/followart/mine && ./node_modules/.bin/next dev -p 3025",
     "dev:followart-cg": "cd tutorials/followart/cg_example && ./node_modules/.bin/next dev -p 3035",
     "dev:absolute-cards": "cd tutorials/absolute-cards/mine && ./node_modules/.bin/next dev --webpack -p 3100",
-    "dev:absolute-cards-cg": "cd tutorials/absolute-cards/cg_example && ./node_modules/.bin/next dev --webpack -p 3200"
+    "dev:absolute-cards-cg": "cd tutorials/absolute-cards/cg_example && ./node_modules/.bin/next dev --webpack -p 3200",
+    "deploy": "sh scripts/deploy.sh"
   },
   "devDependencies": {
     "concurrently": "^9.1.0"
