@@ -283,6 +283,12 @@
     { "source": "/realevate/cg_example/:match*", "destination": "https://ap-codegrid-realevate-cg.vercel.app/realevate/cg_example/:match*" },
     { "source": "/realevate", "destination": "https://ap-codegrid-realevate.vercel.app/realevate/" },
     { "source": "/realevate/", "destination": "https://ap-codegrid-realevate.vercel.app/realevate/" },
-    { "source": "/realevate/:match*", "destination": "https://ap-codegrid-realevate.vercel.app/realevate/:match*" }
+    { "source": "/realevate/:match*", "destination": "https://ap-codegrid-realevate.vercel.app/realevate/:match*" },
+    { "source": "/ripple-slider/cg_example", "destination": "https://ap-codegrid-ripple-slider-cg.vercel.app/ripple-slider/cg_example/" },
+    { "source": "/ripple-slider/cg_example/", "destination": "https://ap-codegrid-ripple-slider-cg.vercel.app/ripple-slider/cg_example/" },
+    { "source": "/ripple-slider/cg_example/:match*", "destination": "https://ap-codegrid-ripple-slider-cg.vercel.app/ripple-slider/cg_example/:match*" },
+    { "source": "/ripple-slider", "destination": "https://ap-codegrid-ripple-slider.vercel.app/ripple-slider/" },
+    { "source": "/ripple-slider/", "destination": "https://ap-codegrid-ripple-slider.vercel.app/ripple-slider/" },
+    { "source": "/ripple-slider/:match*", "destination": "https://ap-codegrid-ripple-slider.vercel.app/ripple-slider/:match*" }
   ]
 }
