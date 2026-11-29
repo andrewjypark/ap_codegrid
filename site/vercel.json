@@ -185,6 +185,12 @@
     { "source": "/grid-shutter/orbit/", "destination": "https://ap-codegrid-grid-shutter.vercel.app/grid-shutter/orbit/" },
     { "source": "/grid-shutter", "destination": "https://ap-codegrid-grid-shutter.vercel.app/grid-shutter" },
     { "source": "/grid-shutter/", "destination": "https://ap-codegrid-grid-shutter.vercel.app/grid-shutter/" },
-    { "source": "/grid-shutter/:match*", "destination": "https://ap-codegrid-grid-shutter.vercel.app/grid-shutter/:match*" }
+    { "source": "/grid-shutter/:match*", "destination": "https://ap-codegrid-grid-shutter.vercel.app/grid-shutter/:match*" },
+    { "source": "/creative-clutter/cg_example", "destination": "https://ap-codegrid-creative-clutter-cg.vercel.app/creative-clutter/cg_example/" },
+    { "source": "/creative-clutter/cg_example/", "destination": "https://ap-codegrid-creative-clutter-cg.vercel.app/creative-clutter/cg_example/" },
+    { "source": "/creative-clutter/cg_example/:match*", "destination": "https://ap-codegrid-creative-clutter-cg.vercel.app/creative-clutter/cg_example/:match*" },
+    { "source": "/creative-clutter", "destination": "https://ap-codegrid-creative-clutter.vercel.app/creative-clutter/" },
+    { "source": "/creative-clutter/", "destination": "https://ap-codegrid-creative-clutter.vercel.app/creative-clutter/" },
+    { "source": "/creative-clutter/:match*", "destination": "https://ap-codegrid-creative-clutter.vercel.app/creative-clutter/:match*" }
   ]
 }

@@ -172,6 +172,8 @@ This starts 5 processes at once (via concurrently), each in its own labeled, col
 - gooey-text-cg - gooey-text/cg_example, at http://localhost:3214/gooey-text/cg_example/
 - grid-shutter - grid-shutter/mine, at http://localhost:3115/grid-shutter/
 - grid-shutter-cg - grid-shutter/cg_example, at http://localhost:3215/grid-shutter/cg_example/
+- creative-clutter - creative-clutter/mine, at http://localhost:3116/creative-clutter/
+- creative-clutter-cg - creative-clutter/cg_example, at http://localhost:3216/creative-clutter/cg_example/
 
 Open http://localhost:8080 and click a project link - the homepage detects it's running
 locally and automatically points each link at that zone's dev server above, instead of the
@@ -213,6 +215,8 @@ production-only or Vercel-only issue. If clicking a nav link locally lands on a 
 | ap-codegrid-sticky-cg | tutorials/sticky-cards/cg_example/ | /sticky-cards/cg_example |
 | ap-codegrid-mubien | tutorials/mubien/mine/ | /mubien (Vite `base`) |
 | ap-codegrid-mubien-cg | tutorials/mubien/cg_example/ | /mubien/cg_example (Vite `base`) |
+| ap-codegrid-creative-clutter | tutorials/creative-clutter/mine/ | /creative-clutter (Vite `base`) |
+| ap-codegrid-creative-clutter-cg | tutorials/creative-clutter/cg_example/ | /creative-clutter/cg_example (Vite `base`) |
 | ap-codegrid-grid-shutter | tutorials/grid-shutter/mine/ | /grid-shutter (basePath) |
 | ap-codegrid-grid-shutter-cg | tutorials/grid-shutter/cg_example/ | /grid-shutter/cg_example (basePath) |
 | ap-codegrid-gooey-text | tutorials/gooey-text/mine/ | /gooey-text (basePath) |
