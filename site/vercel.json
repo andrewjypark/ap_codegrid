@@ -141,6 +141,12 @@
     { "source": "/crency-faq/cg_example/:match*", "destination": "https://ap-codegrid-crency-faq-cg.vercel.app/crency-faq/cg_example/:match*" },
     { "source": "/crency-faq", "destination": "https://ap-codegrid-crency-faq.vercel.app/crency-faq/" },
     { "source": "/crency-faq/", "destination": "https://ap-codegrid-crency-faq.vercel.app/crency-faq/" },
-    { "source": "/crency-faq/:match*", "destination": "https://ap-codegrid-crency-faq.vercel.app/crency-faq/:match*" }
+    { "source": "/crency-faq/:match*", "destination": "https://ap-codegrid-crency-faq.vercel.app/crency-faq/:match*" },
+    { "source": "/danielkorr/cg_example", "destination": "https://ap-codegrid-danielkorr-cg.vercel.app/danielkorr/cg_example/" },
+    { "source": "/danielkorr/cg_example/", "destination": "https://ap-codegrid-danielkorr-cg.vercel.app/danielkorr/cg_example/" },
+    { "source": "/danielkorr/cg_example/:match*", "destination": "https://ap-codegrid-danielkorr-cg.vercel.app/danielkorr/cg_example/:match*" },
+    { "source": "/danielkorr", "destination": "https://ap-codegrid-danielkorr.vercel.app/danielkorr/" },
+    { "source": "/danielkorr/", "destination": "https://ap-codegrid-danielkorr.vercel.app/danielkorr/" },
+    { "source": "/danielkorr/:match*", "destination": "https://ap-codegrid-danielkorr.vercel.app/danielkorr/:match*" }
   ]
 }
